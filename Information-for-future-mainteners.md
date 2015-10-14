@@ -44,6 +44,8 @@ Most important issues to fix
 
 All issues can be found [here][2].
 
+You will also need to remove the "Looking for contributors" page (revert this [commit][23]).
+
 Whole Rewrite
 -------------
 
@@ -84,3 +86,4 @@ If you have any questions, feel free to ask.
 [20]: https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/cfx
 [21]: https://github.com/antoyo/auto-sort-bookmarks/issues/19
 [22]: https://wiki.mozilla.org/E10s
+[23]: https://github.com/antoyo/auto-sort-bookmarks/commit/dcccea98ad34058e63fa1d23953c924434493c6b

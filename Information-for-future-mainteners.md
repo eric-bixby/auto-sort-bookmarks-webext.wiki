@@ -11,7 +11,7 @@ The current release process
 Here is the current process I use to release a new version of Auto-Sort Bookmarks (feel free to change it if you don't like it).
 
  * Increment the version number in [package.json][4].
- * Add the new features and bug fixes in [History.md][5] (Markdown format).
+ * ~~Add the new features and bug fixes in [History.md][5] (Markdown format).~~
  * Update the [README][6] and the description page on [AMO][7] (I used to write the description both in French and in English, but you could delete the French version if you don't speak french).
  * Generate the `.xpi` file with `jpm xpi` (`jpm` is the tool used to run/test/zip the add-on).
  * Upload the new version on [AMO][8].

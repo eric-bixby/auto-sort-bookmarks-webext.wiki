@@ -12,7 +12,7 @@ Here is the current process I use to release a new version of Auto-Sort Bookmark
 
  * Increment the version number in [package.json][4].
  * ~~Add the new features and bug fixes in [History.md][5] (Markdown format).~~
- * Update the [README][6] and the description page on [AMO][7] (I used to write the description both in French and in English, but you could delete the French version if you don't speak french).
+ * Update the [README][6] and the description page on [AMO][7] (I used to write the description both in French and in English, but you could delete the French version if you don't speak French).
  * Generate the `.xpi` file with `jpm xpi` (`jpm` is the tool used to run/test/zip the add-on).
  * Upload the new version on [AMO][8].
  * Write the new features and bug fixes (again) in the appropriate field on [AMO][8].
@@ -21,7 +21,7 @@ Here is the current process I use to release a new version of Auto-Sort Bookmark
 Localization
 ------------
 
-This add-on is translated in french and [german][10] as well as english. You need to update the [locale files][11] so that it works in all these languages.
+This add-on is translated in French and [German][10] as well as English. You need to update the [locale files][11] so that it works in all these languages.
 
 Tests
 -----
@@ -29,7 +29,7 @@ Tests
 The automated tests (`jpm test`) has some issues. Some tests fail. This is an issue that could be possibly fixed. This is partly why I wanted to [rewrite the whole add-on][12].
 Around 571 out of 591 tests passed as of October 13, 2015 with Firefox 41.
 
-Design Desicions
+Design Decisions
 ----------------
 
  * First, I do not use the [places/bookmarks][13] module from the Add-on SDK because it is too slow. I wrote my own [bookmarks][14] module instead.
@@ -37,14 +37,14 @@ Design Desicions
  * Besides, if you want to test this case (many bookmarks), I made a script to generate thousands of bookmarks. You can create a similar script (I wrote one in Rust and the other one in Haskell, you can find them [here][15]).
  * Second, a created a [Thread][16] class and I use it with generators to avoid freezing Firefox while sorting (if this is long, it is not great). It is not really in parallel, but it does a `setTimeout` to allow Firefox to update its UI before continue sorting. The generators are thus used to "pause" the sorting at any time.
 
-Most important issues to fix
-----------------------------
+Issues to fix
+-------------
 
- * High CPU usage ([issue #19][21]).
+~~High CPU usage ([issue #19][21]).~~
 
 All issues can be found [here][2].
 
-You will also need to remove the "Looking for contributors" page (revert this [commit][23]).
+~~You will also need to remove the "Looking for contributors" page (revert this [commit][23]).~~
 
 Whole Rewrite
 -------------

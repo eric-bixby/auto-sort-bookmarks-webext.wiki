@@ -9,8 +9,8 @@ sorting in WebWorker, however, because WebWorkers are only given data-only copy 
 setIndex() in main thread anyways which still caused blocking.
 
 * To prevent blocking, make setTimeout() call within for-loop.  Like the following:
-    setTimeout((function(arg1){
-        return function(){
-            foo(arg1);
-        };
-    }(bar)), 2000);
+`    setTimeout((function(arg1){`
+        `return function(){`
+            `foo(arg1);`
+        `};`
+    `}(bar)), 2000);`

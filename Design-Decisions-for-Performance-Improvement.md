@@ -3,3 +3,9 @@ The purpose of this post is to document the changes made to the code and to expl
 * JavaScript Generators are slow -- TBD.
 
 * Mozilla Bookmark Observer -- might be a bug with Mozilla, but saw several observer events for a single change.  Sorting was also triggering observer events.  This resulted in looping and increased memory usage.  Memory increase caused by cache for observer events during sorting.
+
+* Tried using WebWorker/ChromeWorker/PromiseWorker.  Not able to access chrome/Components.  Was able to able to perform
+sorting in WebWorker, however, because WebWorkers are only given data-only copy of object (no methods), had to perform
+setIndex() in main thread anyways which still caused blocking.
+
+* To prevent blocking, make setTimeout() call within for-loop.

@@ -3,20 +3,22 @@ General Information
 
 Auto-Sort Bookmarks use the Firefox's [Add-on SDK][3].
 
-The [main.js][9] file contains many TODO. You may remove many of them. Many of them are thinks to keep in mind or ideas.
-
 The current release process
 ---------------------------
 
-Here is the current process I use to release a new version of Auto-Sort Bookmarks (feel free to change it if you don't like it).
+Here is the current process to release a new version of Auto-Sort Bookmarks:
 
+Git:
  * Increment the version number in [package.json][4].
- * ~~Add the new features and bug fixes in [History.md][5] (Markdown format).~~
- * Update the [README][6] and the description page on [AMO][7] (I used to write the description both in French and in English, but you could delete the French version if you don't speak French).
+ * Update the [README][6] file.
  * Generate the `.xpi` file with `jpm xpi` (`jpm` is the tool used to run/test/zip the add-on).
+ * Create a git tag with `git tag -a v2.11.0` (with the new version of course) and `git push --tags` to add a new version in the [release page][19].
+ * Create new release notes on github.
+
+AMO:
+ * Update the description page on [AMO][7] (I used to write the description both in French and in English, but you could delete the French version if you don't speak French).
  * Upload the new version on [AMO][8].
  * Write the new features and bug fixes (again) in the appropriate field on [AMO][8].
- * Create a git tag with `git tag -a v2.11.0` (with the new version of course) and `git push --tags` to add a new version in the [release page][19].
 
 Localization
 ------------
@@ -40,16 +42,14 @@ Design Decisions
 Issues to fix
 -------------
 
-~~High CPU usage ([issue #19][21]).~~
+The [TODO][9] file contains the list of TODO items.
 
 All issues can be found [here][2].
-
-~~You will also need to remove the "Looking for contributors" page (revert this [commit][23]).~~
 
 Whole Rewrite
 -------------
 
-I think a rewrite of the add-on should be benificial (mostly because the way I coded it to avoid blocking Firefox while sorting seems bad).
+I think a rewrite of the add-on should be beneficial (mostly because the way I coded it to avoid blocking Firefox while sorting seems bad).
 
 Perhaps it will be better to wait for [e10s][22] and [WebExtensions][1] before rewriting Auto-Sort Bookmarks.
 
@@ -68,11 +68,10 @@ If you have any questions, feel free to ask.
 [2]: https://github.com/antoyo/auto-sort-bookmarks/issues
 [3]: https://developer.mozilla.org/en-US/Add-ons/SDK
 [4]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/package.json
-[5]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/History.md
 [6]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/README.md
 [7]: https://addons.mozilla.org/en-us/firefox/addon/auto-sort-bookmarks/
 [8]: https://addons.mozilla.org/en-us/firefox/
-[9]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/lib/main.js
+[9]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/TODO.md
 [10]: https://github.com/antoyo/auto-sort-bookmarks/issues/3
 [11]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/locale
 [12]: #user-content-whole-rewrite

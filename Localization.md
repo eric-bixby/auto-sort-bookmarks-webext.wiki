@@ -1,3 +1,7 @@
+https://developer.mozilla.org/en-US/Add-ons/SDK/Tutorials/l10n
+
+##Strings in HTML
+
 data/configureFolders.html:
 - data-l10n-id="Folders to Sort - Auto-Sort Bookmarks"
 - data-l10n-id="Folders to Sort"
@@ -8,6 +12,8 @@ data/confirmation.html:
 - data-l10n-id="Yes"
 - data-l10n-id="No"
 - data-l10n-id="Change options"
+
+##Strings in JavaScript
 
 (_ = "sdk/l10n")
 
@@ -23,6 +29,8 @@ lib/configure-folders.js:
 
 lib/main.js:
 - _("sort_bookmarks")
+
+##Strings in Preferences
 
 [\*_title]
 

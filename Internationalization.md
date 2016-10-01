@@ -9,12 +9,12 @@ data/confirmation.html:
 - data-l10n-id="No"
 - data-l10n-id="Change options"
 
-_ = "sdk/l10n"
+(_ = "sdk/l10n")
 
 lib/bookmarks.js:
-_("Bookmarks Menu")
-_("Bookmarks Toolbar")
-_("Unsorted Bookmarks")
+- _("Bookmarks Menu")
+- _("Bookmarks Toolbar")
+- _("Unsorted Bookmarks")
 
 lib/configure-folders.js:
 - _("Recursive")

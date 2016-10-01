@@ -30,12 +30,24 @@ lib/configure-folders.js:
 lib/main.js:
 - _("sort_bookmarks")
 
-##Attributes
+##Preferences
 
 [\*_label]
 
-##Preferences
+[\*_options.\*]
 
 [\*_title]
 
-[\*_options.\*]
+lib/main.js:
+- simplePrefs.on("case_insensitive", adjustSortCriteria);
+- simplePrefs.on("sort_by", adjustSortCriteria);
+- simplePrefs.on("then_sort_by", adjustSortCriteria);
+- simplePrefs.on("folder_sort_by", adjustSortCriteria);
+- simplePrefs.on("inverse", adjustSortCriteria);
+- simplePrefs.on("then_inverse", adjustSortCriteria);
+- simplePrefs.on("folder_inverse", adjustSortCriteria);
+- simplePrefs.on("folder_sort_order", adjustSortCriteria);
+- simplePrefs.on("livemark_sort_order", adjustSortCriteria);
+- simplePrefs.on("smart_bookmark_sort_order", adjustSortCriteria);
+- simplePrefs.on("bookmark_sort_order", adjustSortCriteria);
+- simplePrefs.on("exclude_folders", showConfigureFoldersToExclude(sortIfAuto));

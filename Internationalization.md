@@ -28,4 +28,4 @@ lib/main.js:
 
 [*_label]
 
-[*_options.*]
+[\*_options.\*]

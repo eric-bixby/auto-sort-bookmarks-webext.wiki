@@ -40,6 +40,10 @@ options/combobox:
 - then_sort_by_options
 - folder_sort_by_options
 
+button:
+- exclude_folders_title=Folders to Sort
+- exclude_folders_label=Configure...
+
 preferences:
 - case_insensitive_title=Case Insensitive
 - sort_by_title=Sort By
@@ -52,7 +56,6 @@ preferences:
 - livemark_sort_order_title=Livemark Sort Order
 - smart_bookmark_sort_order_title=Smart Bookmark Sort Order
 - bookmark_sort_order_title=Bookmark Sort Order
-- exclude_folders_title=Folders to Sort
 
 checkbox:
 - auto_sort_title=Auto-sort

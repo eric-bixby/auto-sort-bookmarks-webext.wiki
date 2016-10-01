@@ -32,22 +32,35 @@ lib/main.js:
 
 ##Preferences
 
-[\*_label]
+folder names:
+- menu_title=Bookmarks Menu
+- toolbar_title=Bookmarks Toolbar
+- unsorted_title=Unsorted Bookmarks
 
-[\*_options.\*]
+options/combobox:
+- sort_by_options
+- then_sort_by_options
+- folder_sort_by_options
 
-[\*_title]
+preferences:
+- case_insensitive_title=Case Insensitive
+- sort_by_title=Sort By
+- then_sort_by_title=Then Sort By
+- folder_sort_by_title=Sort Folder By
+- inverse_title=Inverse Order
+- then_inverse_title=Inverse Second Order
+- folder_inverse_title=Inverse Folder Order
+- folder_sort_order_title=Folder Sort Order
+- livemark_sort_order_title=Livemark Sort Order
+- smart_bookmark_sort_order_title=Smart Bookmark Sort Order
+- bookmark_sort_order_title=Bookmark Sort Order
+- exclude_folders_title=Folders to Sort
 
-lib/main.js:
-- simplePrefs.on("case_insensitive", adjustSortCriteria);
-- simplePrefs.on("sort_by", adjustSortCriteria);
-- simplePrefs.on("then_sort_by", adjustSortCriteria);
-- simplePrefs.on("folder_sort_by", adjustSortCriteria);
-- simplePrefs.on("inverse", adjustSortCriteria);
-- simplePrefs.on("then_inverse", adjustSortCriteria);
-- simplePrefs.on("folder_inverse", adjustSortCriteria);
-- simplePrefs.on("folder_sort_order", adjustSortCriteria);
-- simplePrefs.on("livemark_sort_order", adjustSortCriteria);
-- simplePrefs.on("smart_bookmark_sort_order", adjustSortCriteria);
-- simplePrefs.on("bookmark_sort_order", adjustSortCriteria);
-- simplePrefs.on("exclude_folders", showConfigureFoldersToExclude(sortIfAuto));
+checkbox:
+- auto_sort_title=Auto-sort
+
+number:
+- delay_title=Delay
+- folder_delay_title=Delay for Folders
+
+lib/main.js

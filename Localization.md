@@ -15,8 +15,6 @@ data/confirmation.html:
 
 ##JavaScript
 
-(_ = "sdk/l10n")
-
 lib/bookmarks.js:
 - _("Bookmarks Menu")
 - _("Bookmarks Toolbar")
@@ -62,5 +60,3 @@ checkbox:
 number:
 - delay_title=Delay
 - folder_delay_title=Delay for Folders
-
-lib/main.js

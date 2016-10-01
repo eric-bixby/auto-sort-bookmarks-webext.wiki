@@ -28,38 +28,40 @@ lib/configure-folders.js:
 lib/main.js:
 - _("sort_bookmarks")
 
-##Preferences
+##Global
 
 folder names:
 - menu_title=Bookmarks Menu
 - toolbar_title=Bookmarks Toolbar
 - unsorted_title=Unsorted Bookmarks
 
-options/combobox:
-- sort_by_options
-- then_sort_by_options
-- folder_sort_by_options
+##Preferences
 
 button:
 - exclude_folders_title=Folders to Sort
 - exclude_folders_label=Configure...
 
-preferences:
-- case_insensitive_title=Case Insensitive
+list-box:
 - sort_by_title=Sort By
 - then_sort_by_title=Then Sort By
 - folder_sort_by_title=Sort Folder By
+
+list-box-options:
+- sort_by_options
+- then_sort_by_options
+- folder_sort_by_options
+
+checkbox:
+- auto_sort_title=Auto-sort
+- case_insensitive_title=Case Insensitive
 - inverse_title=Inverse Order
 - then_inverse_title=Inverse Second Order
 - folder_inverse_title=Inverse Folder Order
+
+combo-box:
 - folder_sort_order_title=Folder Sort Order
 - livemark_sort_order_title=Livemark Sort Order
 - smart_bookmark_sort_order_title=Smart Bookmark Sort Order
 - bookmark_sort_order_title=Bookmark Sort Order
-
-checkbox:
-- auto_sort_title=Auto-sort
-
-number:
 - delay_title=Delay
 - folder_delay_title=Delay for Folders

@@ -1,3 +1,4 @@
+<pre>
 data/configureFolders.html:        <title data-l10n-id="Folders to Sort - Auto-Sort Bookmarks"></title>
 data/configureFolders.html:        <h2 data-l10n-id="Folders to Sort"></h2>
 data/configureFolders.html:        <p data-l10n-id="Uncheck the folders to exclude when sorting."></p>
@@ -19,3 +20,4 @@ lib/configure-folders.js:                        loadingText: _("Loading..."),
 
 lib/main.js:const _ = require("sdk/l10n").get;
 lib/main.js:        label: _("sort_bookmarks"),
+</pre>

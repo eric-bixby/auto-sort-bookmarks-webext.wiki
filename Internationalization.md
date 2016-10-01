@@ -23,3 +23,9 @@ lib/configure-folders.js:
 
 lib/main.js:
 - _("sort_bookmarks")
+
+[*_title]
+
+[*_label]
+
+[*_options.*]

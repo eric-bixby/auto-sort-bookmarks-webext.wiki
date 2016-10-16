@@ -28,12 +28,20 @@ lib/configure-folders.js:
 lib/main.js:
 - _("sort_bookmarks")
 
-##Global
+##Miscellaneous
 
-folder names:
+toolbar/tool-tip:
+sort_bookmarks=Sort Bookmarks
+
+folders:
 - menu_title=Bookmarks Menu
 - toolbar_title=Bookmarks Toolbar
 - unsorted_title=Unsorted Bookmarks
+
+folders:
+- Bookmarks Menu=Bookmarks Menu
+- Bookmarks Toolbar=Bookmarks Toolbar
+- Unsorted Bookmarks=Other Bookmarks
 
 ##Preferences (inline options)
 

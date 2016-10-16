@@ -35,7 +35,7 @@ folder names:
 - toolbar_title=Bookmarks Toolbar
 - unsorted_title=Unsorted Bookmarks
 
-##Preferences
+##Preferences (inline options)
 
 button:
 - exclude_folders_title=Folders to Sort

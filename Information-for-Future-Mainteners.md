@@ -16,9 +16,9 @@ Git:
  * Create new release notes on github.
 
 AMO:
- * Update the description page on [AMO][7] (I used to write the description both in French and in English, but you could delete the French version if you don't speak French).
+ * Update the description page on [AMO][7].
  * Upload the new version on [AMO][8].
- * Write the new features and bug fixes (again) in the appropriate field on [AMO][8].
+ * Write the new features and bug fixes on [AMO][8].
 
 Localization
 ------------
@@ -29,7 +29,6 @@ Tests
 -----
 
 The automated tests (`jpm test`) has some issues. Some tests fail. This is an issue that could be possibly fixed. This is partly why I wanted to [rewrite the whole add-on][12].
-Around 571 out of 591 tests passed as of October 13, 2015 with Firefox 41.
 
 Design Decisions
 ----------------

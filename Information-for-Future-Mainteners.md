@@ -36,7 +36,6 @@ Design Decisions
  * First, I do not use the [places/bookmarks][13] module from the Add-on SDK because it is too slow. I wrote my own [bookmarks][14] module instead.
  * When a user has many bookmarks, it takes a lot of time to sort, so I made this choice to get a faster sorting.
  * Besides, if you want to test this case (many bookmarks), I made a script to generate thousands of bookmarks. You can create a similar script (I wrote one in Rust and the other one in Haskell, you can find them [here][15]).
- * Second, a created a [Thread][16] class and I use it with generators to avoid freezing Firefox while sorting (if this is long, it is not great). It is not really in parallel, but it does a `setTimeout` to allow Firefox to update its UI before continue sorting. The generators are thus used to "pause" the sorting at any time.
 
 Issues to fix
 -------------
@@ -73,11 +72,10 @@ If you have any questions, feel free to ask.
 [9]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/TODO.md
 [10]: https://github.com/antoyo/auto-sort-bookmarks/issues/3
 [11]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/locale
-[12]: #user-content-whole-rewrite
+[12]: #whole-rewrite
 [13]: https://developer.mozilla.org/en-US/Add-ons/SDK/Low-Level_APIs/places_bookmarks
 [14]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/lib/bookmarks.js
 [15]: http://codereview.stackexchange.com/questions/101621/netscape-bookmark-file-generator
-[16]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/lib/thread.js
 [17]: https://github.com/antoyo/auto-sort-bookmarks/tree/palemoon
 [18]: https://addons.palemoon.org/extensions/all-extensions/
 [19]: https://github.com/antoyo/auto-sort-bookmarks/releases

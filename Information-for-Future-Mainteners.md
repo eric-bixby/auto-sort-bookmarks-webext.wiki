@@ -57,7 +57,6 @@ Palemoon version
  * I made a [palemoon branch][17] to keep a version compatible with Palemoon.
  * If you want to support this Firefox fork, you can find a version working with Palemoon in this branch.
  * I tried to add it of the [Palemoon add-ons website][18] but I have not found how to do it.
- * I contacted someone by PM on their forum, but I have not got a response. You could no doubt found more details by posting on their forum.
  * The Palemoon version still use the old [`cfx`][20] tool.
 
 If you have any questions, feel free to ask.
@@ -77,7 +76,7 @@ If you have any questions, feel free to ask.
 [14]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/lib/bookmarks.js
 [15]: http://codereview.stackexchange.com/questions/101621/netscape-bookmark-file-generator
 [17]: https://github.com/antoyo/auto-sort-bookmarks/tree/palemoon
-[18]: https://addons.palemoon.org/extensions/all-extensions/
+[18]: https://addons.palemoon.org/
 [19]: https://github.com/antoyo/auto-sort-bookmarks/releases
 [20]: https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/cfx
 [21]: https://github.com/antoyo/auto-sort-bookmarks/issues/19

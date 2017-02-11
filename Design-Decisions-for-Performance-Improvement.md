@@ -12,10 +12,10 @@ setIndex() in main thread anyways which still caused blocking.
 * To prevent blocking, make setTimeout() calls within for-loop; this gives browser time to do UI stuff.
 Like the following:<br>
 `
-    setTimeout((function(arg1){
-        return function(){
-            foo(arg1);
-        };
-    }(bar)), 2000);
+>    setTimeout((function(arg1){
+>        return function(){
+>            foo(arg1);
+>        };
+>    }(bar)), 2000);
 `
 * Be careful what you remove -- there was code added for better performance on Windows.  It got deleted because it made no difference on MacOS.  Need to add comments for this type of code.

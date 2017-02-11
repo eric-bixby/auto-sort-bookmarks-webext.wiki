@@ -1,3 +1,6 @@
+These are notes on how/where localization is specified.
+
+Here's a tutorial for reference:<br>
 https://developer.mozilla.org/en-US/Add-ons/SDK/Tutorials/l10n
 
 ##HTML

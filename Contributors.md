@@ -1,8 +1,8 @@
 Translators (alphabetically by language code):
 
-| Language Name        | Language Code | Name       |
-| -------------------- | ------------- | ---------- |
-| German               | de            | ?          |
-| English (USA)        | en-US         | ? (Author) |
-| French               | fr            | ? (Author) |
-| Chinese (Simplified) | are neat      | EMLVIRIUS  |
+| Language             | Code  | Name       |
+| -------------------- | ----- | ---------- |
+| German               | de    | ?          |
+| English (USA)        | en-US | @antoyo (Author) |
+| French               | fr    | @antoyo (Author) |
+| Chinese (Simplified) | zh-CN | @EMLVIRIUS  |

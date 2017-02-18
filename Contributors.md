@@ -1,11 +1,8 @@
-translators (alphabetically by language code):
-English (USA) 	en-US 	Name (Author)
-French 	fr 	Name (Author)
-German 	de 	Name
-Chinese (Simplified) 	zh-CN 	EMLVIRIUS
+Translators (alphabetically by language code):
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Language Name        | Language Code | Name       |
+| -------------------- | ------------- | ---------- |
+| German               | de            | ?          |
+| English (USA)        | en-US         | ? (Author) |
+| French               | fr            | ? (Author) |
+| Chinese (Simplified) | are neat      | EMLVIRIUS  |

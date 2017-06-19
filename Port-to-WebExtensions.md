@@ -1,0 +1,7 @@
+The intent of this page is to capture my notes, design decisions, and miscellany for the task of porting the auto-sort-bookmarks add-on from using the Mozilla add-on API to the Chrome Web Extensions API.
+
+Because Palemoon does not currently plan to switch to Web Extensions, this add-on will need to be forked.  The main fork will migrate to Web Extensions and the new fork (ASB-PM) will support Palemoon exclusively.
+
+The "embedded" feature will be used to migrate settings stored using the Mozilla API to Web Extension.  This means a minor release of the add-on will be needed that will migrate settings from the old storage location to the new location.  Otherwise, users will just need to use the default settings from the Web Extension version of the add-on.
+
+I found a tool called 'weh' which stands for Web Extension Helper.  It's available via NPM.  It's a tool and framework.  This helps with creating add-ons for Chrome, Edge, and Opera.  However, Edge doesn't support the bookmarks API so there's no point supporting Edge.

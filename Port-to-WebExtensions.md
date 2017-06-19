@@ -19,4 +19,6 @@ manifest.json:
     "persistent": true
   },
 ***
-const xxx = require("sdk");
+remove: const sdk = require("sdk");
+remove: exports.x = x;
+***

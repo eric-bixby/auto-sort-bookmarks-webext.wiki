@@ -6,3 +6,9 @@ Translators (alphabetically by language code):
 | English (USA)        | en-US | [antoyo](https://github.com/antoyo) |
 | French               | fr    | [antoyo](https://github.com/antoyo) |
 | Chinese (Simplified) | zh-CN | [EMLVIRUS](https://github.com/EMLVIRUS) |
+
+Beta Testers:
+
+| Name       |
+| ---------- |
+| Michael P. |

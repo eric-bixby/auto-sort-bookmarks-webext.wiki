@@ -6,16 +6,12 @@ The "[embedded](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Embedd
 
 I found a tool called '[weh](https://www.npmjs.com/package/weh)' which stands for Web Extension Helper.  It's available via NPM.  It's a tool and kind-of-framework.  This helps with creating add-ons for Firefox, Chrome, Edge, and Opera.  However, Edge doesn't support the bookmarks API so there's no point supporting Edge.
 
+In Web-Extensions, background is the entry point.
+
 ***
 
-- [ ] package.json -> manifest.json
-- [ ] package.json: "main": "lib/main.js",
-    manifest.json:
-      "background": {
-        "scripts": [
-        "background/main.js"
-      ],
-      "persistent": true
-    },
+- [ ] transfer data from "package.json" to "manifest.json"
+- [ ] write Python script to convert preferences in "package.json" to "defaults-weh".json
 - [ ] remove: const sdk = require("sdk");
 - [ ] remove: exports.x = x;
+- [ ] combine files into single js file.

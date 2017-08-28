@@ -5,4 +5,4 @@ Translators (alphabetically by language code):
 | German               | de    | [Wawuschel](https://github.com/Wawuschel) |
 | English (USA)        | en-US | [antoyo](https://github.com/antoyo) |
 | French               | fr    | [antoyo](https://github.com/antoyo) |
-| Chinese (Simplified) | zh-CN | [EMLVIRUS](https://github.com/EMLVIRUS) |
+| Chinese (Simplified) | zh-CN | [Rictusempra](https://github.com/Rictusempra) |

@@ -10,9 +10,19 @@ Before, "main" in "package.json" determined the starting point.  Then require/im
 
 ***
 
-- [ ] transfer meta-data from "package.json" to "manifest.json"
-- [ ] write Python script to convert preferences in "package.json" to "defaults-weh".json
-- [ ] use weh for preferences
+[old way]
+about:config
+extensions.<addon_id_from_package_json>
+
+[new way]
+* how does user see web-ext storage?
+
+***
+
+- [x] manually transfer meta-data from "package.json" to "manifest.json"
+- [x] write Python script to convert preferences in "package.json" to "defaults-weh".json
+- [x] use weh for preference management
+- [ ] create hybrid version for migration of preferences
 - [ ] remove require statements
 - [ ] remove import statements
 - [ ] remove export statements

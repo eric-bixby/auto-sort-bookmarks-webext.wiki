@@ -10,12 +10,13 @@ Before, "main" in "package.json" determined the starting point.  Then require/im
 
 ***
 
+View Preferences:
 [old way]
-about:config
-extensions.<addon_id_from_package_json>
+* Enter "about:config" into addressbar; filter by "extensions.<addon-id>"
 
 [new way]
-* how does user see web-ext storage?
+MacOS:
+~/Library/Application Support/Firefox/Profiles/*/browser-extension-data/<addon-id>/storage.js
 
 ***
 

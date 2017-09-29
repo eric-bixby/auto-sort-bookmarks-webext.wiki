@@ -1,3 +1,5 @@
+## Objective
+
 The intent of this page is to capture my notes, design decisions, and miscellany for the task of porting the auto-sort-bookmarks add-on from using the Mozilla add-on API to the Chrome Web Extensions API.
 
 Because Palemoon does not currently plan to switch to Web Extensions, this add-on will need to be forked.  The main fork will migrate to Web Extensions and the new fork (ASB-PM) will support Palemoon exclusively.
@@ -8,19 +10,14 @@ I found a tool called '[weh](https://www.npmjs.com/package/weh)', which stands f
 
 Before, "main" in "package.json" determined the starting point.  Then require/import statements were used to load additional code.  Now, "background" in "manifest.json" loads all the code.
 
-***
-
 ## View Preferences
 ### old way
 * Enter "about:config" into addressbar; filter by "extensions.<addon-id>"
-
 ### new way
-
 MacOS:
 ~/Library/Application Support/Firefox/Profiles/*/browser-extension-data/<addon-id>/storage.js
 
-***
-
+## TODO
 - [x] manually transfer meta-data from "package.json" to "manifest.json"
 - [x] write Python script to convert preferences in "package.json" to "defaults-weh".json
 - [x] use weh for preference management

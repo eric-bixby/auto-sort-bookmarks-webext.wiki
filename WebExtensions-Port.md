@@ -12,10 +12,10 @@ Before, "main" in "package.json" determined the starting point.  Then require/im
 
 ## View Preferences
 ### old way
-* Enter "about:config" into addressbar; filter by "extensions.<addon-id>"
+* Enter "about:config" into addressbar; filter by "extensions.[addon-id]"
 ### new way
 MacOS:
-~/Library/Application Support/Firefox/Profiles/*/browser-extension-data/<addon-id>/storage.js
+~/Library/Application Support/Firefox/Profiles/*/browser-extension-data/[addon-id]/storage.js
 
 ## TODO
 - [x] manually transfer meta-data from "package.json" to "manifest.json"

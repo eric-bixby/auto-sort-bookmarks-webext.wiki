@@ -10,6 +10,14 @@ I found a tool called '[weh](https://www.npmjs.com/package/weh)', which stands f
 
 Before, "main" in "package.json" determined the starting point.  Then require/import statements were used to load additional code.  Now, "background" in "manifest.json" loads all the code.
 
+## weh Preferences storage
+
+    background/weh-bg-prefs.js:        var prefsStr = localStorage.getItem("weh-prefs");
+    background/weh-bg-prefs.js:            localStorage.setItem("weh-prefs", prefsStr);
+
+    content/popup.html:<script src="weh-prefs.js"></script>
+    content/settings.html:<script src="weh-prefs.js"></script>
+
 ## View Preferences
 ### old way
 * Enter "about:config" into addressbar; filter by "extensions.[addon-id]"

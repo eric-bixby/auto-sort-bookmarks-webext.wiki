@@ -25,6 +25,10 @@ Before, "main" in "package.json" determined the starting point.  Then require/im
 MacOS:
 ~/Library/Application Support/Firefox/Profiles/*/browser-extension-data/[addon-id]/storage.js
 
+## manifest.json
+* "application" needed for firefox, not supported by chrome.
+* "version_name" supported by chrome, not supported by firefox.
+
 ## TODO
 - [x] manually transfer meta-data from "package.json" to "manifest.json"
 - [x] write Python script to convert preferences in "package.json" to "defaults-weh".json

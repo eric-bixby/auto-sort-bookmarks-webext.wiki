@@ -22,9 +22,9 @@ Before, "main" in "package.json" determined the starting point.  Then require/im
 ### old way
 * Enter "about:config" into addressbar; filter by "extensions.[addon-id]"
 ### new way
-MacOS:
+#### MacOS:
 ~/Library/Application Support/Firefox/Profiles/*/browser-extension-data/[addon-id]/storage.js
-Chrome:
+#### Chrome:
 1. Window -> Extensions
 1. Inspect view: background page
 1. Application tab

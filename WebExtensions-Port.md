@@ -25,10 +25,10 @@ Before, "main" in "package.json" determined the starting point.  Then require/im
 MacOS:
 ~/Library/Application Support/Firefox/Profiles/*/browser-extension-data/[addon-id]/storage.js
 Chrome:
-# Window -> Extensions
-# Inspect view: background page
-# Application tab
-# Storage -> Local Storage
+1 Window -> Extensions
+1 Inspect view: background page
+1 Application tab
+1 Storage -> Local Storage
 
 ## manifest.json
 * "application" needed for firefox, not supported by chrome.

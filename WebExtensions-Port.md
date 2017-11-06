@@ -33,7 +33,7 @@ MacOS:
 - [x] manually transfer meta-data from "package.json" to "manifest.json"
 - [x] write Python script to convert preferences in "package.json" to "defaults-weh".json
 - [x] use weh for preference management
-- [ ] remove require statements
-- [ ] remove import statements
-- [ ] remove export statements
-- [ ] remove class statements
+- [x] remove require statements
+- [x] remove import statements
+- [x] remove export statements
+- [x] port class statements to ES6

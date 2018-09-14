@@ -44,23 +44,6 @@ The [TODO][9] file contains the list of TODO items.
 
 All issues can be found [here][2].
 
-Whole Rewrite
--------------
-
-I think a rewrite of the add-on should be beneficial (mostly because the way I coded it to avoid blocking Firefox while sorting seems bad).
-
-Perhaps it will be better to wait for [e10s][22] and [WebExtensions][1] before rewriting Auto-Sort Bookmarks.
-
-Palemoon version
-----------------
-
- * I made a [palemoon branch][17] to keep a version compatible with Palemoon.
- * If you want to support this Firefox fork, you can find a version working with Palemoon in this branch.
- * I tried to add it of the [Palemoon add-ons website][18] but I have not found how to do it.
- * The Palemoon version still use the old [`cfx`][20] tool.
-
-If you have any questions, feel free to ask.
-
 [1]: https://wiki.mozilla.org/WebExtensions
 [2]: https://github.com/antoyo/auto-sort-bookmarks/issues
 [3]: https://developer.mozilla.org/en-US/Add-ons/SDK
@@ -71,14 +54,9 @@ If you have any questions, feel free to ask.
 [9]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/TODO.md
 [10]: https://github.com/antoyo/auto-sort-bookmarks/issues/3
 [11]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/locale
-[12]: #whole-rewrite
 [13]: https://developer.mozilla.org/en-US/Add-ons/SDK/Low-Level_APIs/places_bookmarks
 [14]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/lib/bookmarks.js
 [15]: http://codereview.stackexchange.com/questions/101621/netscape-bookmark-file-generator
-[17]: https://github.com/antoyo/auto-sort-bookmarks/tree/palemoon
-[18]: https://addons.palemoon.org/
 [19]: https://github.com/antoyo/auto-sort-bookmarks/releases
-[20]: https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/cfx
 [21]: https://github.com/antoyo/auto-sort-bookmarks/issues/19
-[22]: https://wiki.mozilla.org/E10s
 [23]: https://github.com/antoyo/auto-sort-bookmarks/commit/dcccea98ad34058e63fa1d23953c924434493c6b

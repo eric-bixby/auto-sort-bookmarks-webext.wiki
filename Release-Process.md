@@ -13,7 +13,7 @@ AMO:
  * Write the new features and bug fixes on [AMO][8].
 
 [4]: https://github.com/eric-bixby/auto-sort-bookmarks-webext/blob/master/src/manifest.json
-[6]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/README.md
+[6]: https://github.com/eric-bixby/auto-sort-bookmarks-webext/blob/master/README.md
 [7]: https://addons.mozilla.org/en-us/firefox/addon/auto-sort-bookmarks/
 [8]: https://addons.mozilla.org/en-us/firefox/
 [19]: https://github.com/eric-bixby/auto-sort-bookmarks-webext/releases

@@ -1,9 +1,3 @@
-General Information
--------------------
-
-The current release process
----------------------------
-
 Here is the current process to release a new version of Auto-Sort Bookmarks:
 
 Git:
@@ -18,20 +12,8 @@ AMO:
  * Upload the new version on [AMO][8].
  * Write the new features and bug fixes on [AMO][8].
 
-Issues to fix
--------------
-
-The [TODO][9] file contains the list of TODO items.
-
-All issues can be found [here][2].
-
-[1]: https://wiki.mozilla.org/WebExtensions
-[2]: https://github.com/antoyo/auto-sort-bookmarks/issues
 [4]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/package.json
 [6]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/README.md
 [7]: https://addons.mozilla.org/en-us/firefox/addon/auto-sort-bookmarks/
 [8]: https://addons.mozilla.org/en-us/firefox/
-[9]: https://github.com/antoyo/auto-sort-bookmarks/blob/master/TODO.md
 [19]: https://github.com/antoyo/auto-sort-bookmarks/releases
-[21]: https://github.com/antoyo/auto-sort-bookmarks/issues/19
-[23]: https://github.com/antoyo/auto-sort-bookmarks/commit/dcccea98ad34058e63fa1d23953c924434493c6b

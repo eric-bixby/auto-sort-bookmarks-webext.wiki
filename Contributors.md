@@ -8,6 +8,6 @@ Translators (alphabetically by language code):
 | fr    | French               | [antoyo](https://github.com/antoyo)           |
 | it    | Italian              |                                               |
 | ja    | Japanese             |                                               |
-| pt-BR | Portuguese           | ? |
+| pt-BR | Portuguese           | [Felipefpl](https://github.com/Felipefpl)     |
 | zh-CN | Chinese (Simplified) | [Rictusempra](https://github.com/Rictusempra) |
 | zh-TW | Chinese (Taiwan)     |                                               |

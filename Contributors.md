@@ -1,8 +1,12 @@
 Translators (alphabetically by language code):
 
-| Language             | Code  | Author     |
-| -------------------- | ----- | ---------- |
-| German               | de    | [Wawuschel](https://github.com/Wawuschel) |
-| English (USA)        | en-US | [antoyo](https://github.com/antoyo) |
-| French               | fr    | [antoyo](https://github.com/antoyo) |
-| Chinese (Simplified) | zh-CN | [Rictusempra](https://github.com/Rictusempra) |
+| Code  | Language             | Author                                        |
+| ----- | -------------------- | --------------------------------------------- |
+| de    | German               | [Wawuschel](https://github.com/Wawuschel)     |
+| en-US | English (USA)        | [antoyo](https://github.com/antoyo)           |
+| es    | Spanish              |                                               |
+| fr    | French               | [antoyo](https://github.com/antoyo)           |
+| it    | Italian              |                                               |
+| ja    | Japanese             |                                               |
+| zh-CN | Chinese (Simplified) | [Rictusempra](https://github.com/Rictusempra) |
+| zh-TW | Chinese              |                                               |

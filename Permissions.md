@@ -4,6 +4,6 @@ The permissions are defined in the manifest.json file.
 | -------------- | ----- |
 | [bookmarks](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/bookmarks)| Retrieve existing bookmarks and organize bookmarks |
 | [downloads](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/downloads) | Download exported translation file |
-| [history](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/history) | Sort bookmarks based on the time/date of last visit |
+| [history](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/history) | Sort bookmarks based on the time/date of last visit and visit count |
 | [storage](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage) | Store perferences/settings in local.storage |
 | [tabs](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/tabs) | Open a tab for Settings, Configure Folders and Translation pages |

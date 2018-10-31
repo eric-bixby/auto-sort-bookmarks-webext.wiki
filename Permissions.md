@@ -1,9 +1,9 @@
 The permissions are defined in the manifest.json file.
 
-| Permission | Usage |
-| ---------- | ----- |
-| bookmarks  | |
-| downloads  | |
-| history    | |
-| storage    | |
-| tabs       | |
+| Permission | API | Description |
+| ---------- | --- | ----------- |
+| bookmarks  | [bookmarks](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/bookmarks)| ? |
+| downloads  | x | ? |
+| history    | x | ? |
+| storage    | x | ? |
+| tabs       | x | ? |

@@ -1,4 +1,4 @@
-The permissions are defined in the manifest.json file.
+The permissions are defined in the manifest.json file.  Each permission corresponds to an API.  Each link will bring you to the corresponding API documentation.
 
 | Permission/API | Usage |
 | -------------- | ----- |

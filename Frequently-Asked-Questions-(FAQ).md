@@ -9,7 +9,8 @@ On Wed, Mar 14, 2018 at 1:28 AM, Connect wrote:
 
 **How do I change the language used by the add-on?**
 
-Use the following guide: [Testing out your extension](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization#Testing_out_your_extension)
+My default Firefox add-ons use the language specified by the Operating System (OS).  If the ASB add-on [supports your language](https://github.com/eric-bixby/auto-sort-bookmarks-webext/wiki/Contributors), then use the following guide to override the language specified by the OS: [Testing out your extension](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization#Testing_out_your_extension).
+If your language is not supported, then you can use the "Translation" page to provide your own custom translation.
 
 **Why does the addon need to access Firefox history?**
 

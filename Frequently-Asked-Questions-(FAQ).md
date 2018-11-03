@@ -1,9 +1,15 @@
-Q: How do I change the language used by the add-on?
-A: I used the following guide to test different languages:
+**Q:** How do I change the language used by the add-on?
+
+**A:** I used the following guide to test different languages:
 [Testing out your extension](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization#Testing_out_your_extension)
 
-Q: Why does the addon need to access Firefox history?
-A: I created a wiki page to document the [permissions](https://github.com/eric-bixby/auto-sort-bookmarks-webext/wiki/Permissions) requested by the ASB add-on and the usage.
+***
+
+**Q:** Why does the addon need to access Firefox history?
+
+**A:** I created a wiki page to document the [permissions](https://github.com/eric-bixby/auto-sort-bookmarks-webext/wiki/Permissions) requested by the ASB add-on and the usage.
+
+***
 
 **Q:** Why does options/preferences page keep showing or startup?
 

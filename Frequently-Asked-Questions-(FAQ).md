@@ -1,3 +1,10 @@
+Q: How do I change the language used by the add-on?
+A: I used the following guide to test different languages:
+[Testing out your extension](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Internationalization#Testing_out_your_extension)
+
+Q: Why does the addon need to access Firefox history?
+A: I created a wiki page to document the [permissions](https://github.com/eric-bixby/auto-sort-bookmarks-webext/wiki/Permissions) requested by the ASB add-on and the usage.
+
 **Q:** Why does options/preferences page keep showing or startup?
 
 **A:** In versions prior to 3.3, your preferences are stored as a cookie in Firefox and cookies are being cleared on startup.  Either disable clearing cookies or exclude the clearing of the auto-sort-bookmarks cookie.  Starting in version 3.3, preferences are no longer stored as a cookie.

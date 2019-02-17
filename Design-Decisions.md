@@ -1,4 +1,4 @@
-The purpose of this post is to document the changes made to the code and to explain the thought process for design decisions.
+The purpose of this page is to document the changes made to the code and to explain the thought process for design decisions.
 
 * JavaScript Generators are slow:<br>
 https://strongloop.com/strongblog/how-to-generators-node-js-yield-use-cases/

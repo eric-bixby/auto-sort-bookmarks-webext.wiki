@@ -1,4 +1,4 @@
-The permissions are defined in the [manifest.json](auto-sort-bookmarks-webext/src/manifest.json) file.  Each permission corresponds to an API.  Each link will bring you to the corresponding API documentation.
+The permissions are defined in the [manifest.json](https://github.com/eric-bixby/auto-sort-bookmarks-webext/blob/master/src/manifest.json) file.  Each permission corresponds to an API.  Each link will bring you to the corresponding API documentation.
 
 | Permission/API | Usage |
 | -------------- | ----- |

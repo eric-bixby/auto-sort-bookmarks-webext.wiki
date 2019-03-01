@@ -3,7 +3,7 @@ These are notes on how/where localization is specified.
 Here's a tutorial for reference:<br>
 https://developer.mozilla.org/en-US/Add-ons/SDK/Tutorials/l10n
 
-##HTML
+## HTML
 
 data/configureFolders.html:
 - data-l10n-id="Folders to Sort - Auto-Sort Bookmarks"
@@ -16,7 +16,7 @@ data/confirmation.html:
 - data-l10n-id="No"
 - data-l10n-id="Change options"
 
-##JavaScript
+## JavaScript
 
 lib/bookmarks.js:
 - _("Bookmarks Menu")
@@ -31,7 +31,7 @@ lib/configure-folders.js:
 lib/main.js:
 - _("sort_bookmarks")
 
-##Miscellaneous
+## Miscellaneous
 
 toolbar/tool-tip:
 sort_bookmarks=Sort Bookmarks
@@ -46,7 +46,7 @@ folders:
 - Bookmarks Toolbar=Bookmarks Toolbar
 - Unsorted Bookmarks=Other Bookmarks
 
-##Preferences (inline options)
+## Preferences (inline options)
 
 button:
 - exclude_folders_title=Folders to Sort

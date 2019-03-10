@@ -7,7 +7,7 @@ Translators (alphabetically by language code):
 | es    | Spanish                |                                               |
 | fr    | French                 | [antoyo](https://github.com/antoyo) - needs to be converted to new format |
 | it    | Italian                |                                               |
-| ja    | Japanese               |                                               |
+| ja    | Japanese               | [Shitennouji](https://github.com/Shitennouji) |
 | pt-BR | Portuguese (Brazilian) | [Felipefpl](https://github.com/Felipefpl)     |
 | zh-CN | Chinese (Simplified)   | [Rictusempra](https://github.com/Rictusempra) - needs to be converted to new format |
 | zh-TW | Chinese (Taiwan)       |                                               |

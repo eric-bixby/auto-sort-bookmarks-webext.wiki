@@ -4,10 +4,10 @@ Translators (alphabetically by language code):
 | ----- | ---------------------- | --------------------------------------------- |
 | de    | German                 | [Wawuschel](https://github.com/Wawuschel) - needs to be converted to new format |
 | en    | English                | [antoyo](https://github.com/antoyo)           |
-| es    | Spanish                |                                               |
+| es    | Spanish                | (needed)                                      |
 | fr    | French                 | [antoyo](https://github.com/antoyo) - needs to be converted to new format |
-| it    | Italian                |                                               |
+| it    | Italian                | (needed)                                      |
 | ja    | Japanese               | [Shitennouji](https://github.com/Shitennouji) |
 | pt-BR | Portuguese (Brazilian) | [Felipefpl](https://github.com/Felipefpl)     |
 | zh-CN | Chinese (Simplified)   | [Rictusempra](https://github.com/Rictusempra) - needs to be converted to new format |
-| zh-TW | Chinese (Taiwan)       |                                               |
+| zh-TW | Chinese (Taiwan)       | (needed)                                      |

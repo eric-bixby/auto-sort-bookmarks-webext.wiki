@@ -9,5 +9,6 @@ Translators (alphabetically by language code):
 | it    | Italian                | (needed)                                      |
 | ja    | Japanese               | [Shitennouji](https://github.com/Shitennouji) - in progress |
 | pt-BR | Portuguese (Brazilian) | [Felipefpl](https://github.com/Felipefpl)     |
+| sv-SE | Swedish                | [Sopor](https://github.com/Sopor)             |
 | zh-CN | Chinese (Simplified)   | [Rictusempra](https://github.com/Rictusempra) - needs to be converted to new format |
 | zh-TW | Chinese (Taiwan)       | (needed)                                      |

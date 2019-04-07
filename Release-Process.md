@@ -8,7 +8,7 @@ Git:
 `git tag -a v2.11.0`
  * Push new tag to git repo.
 `git push --tags`
- * Create new release on the [release page][3].
+ * Create new release on the [release page][3] and upload XPI file.
 
 AMO:
  * Update the description page on [AMO][4].

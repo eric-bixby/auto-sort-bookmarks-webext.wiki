@@ -3,4 +3,7 @@ Dependencies:
 * [weh](https://www.npmjs.com/package/weh)
 * [web-ext](https://www.npmjs.com/package/web-ext)
 
-Use "build_ff.sh" to build.
+Steps to build:
+`weh --no-watch`
+
+Use "build_ff.sh" to build for release.

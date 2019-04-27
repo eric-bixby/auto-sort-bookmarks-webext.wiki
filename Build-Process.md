@@ -7,4 +7,5 @@
 ### Build
 `weh --no-watch`
 
-Use "build_ff.sh" to build for release.
+### Release
+`build_ff.sh`

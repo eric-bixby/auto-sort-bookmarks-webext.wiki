@@ -1,6 +1,6 @@
 Here is the current process to release a new version of Auto-Sort Bookmarks:
 
-Git:
+### Git
  * Increment the version number in [manifest.json][1].
  * Update the [README][2] file.
  * Generate the `.xpi` file.
@@ -10,7 +10,7 @@ Git:
 `git push --tags`
  * Create new release on the [release page][3] and upload XPI file.
 
-AMO:
+### AMO
  * Update the description page on [AMO][4].
  * Upload the new version on [AMO][4].
  * Create new release notes on [AMO][4].

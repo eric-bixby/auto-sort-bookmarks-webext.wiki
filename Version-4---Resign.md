@@ -8,8 +8,8 @@ Limitations
 
 Solutions
 
-* Remove dependency on "Web Extensions".  Only use API to import/export of data.  Everything else should be independent of the WebExt-API and the browser.
+* Remove dependency on "Web Extensions".  Only use API to import/export of data.  Everything else should be independent of the WebExt-API and the browser.  If the user wishes to import the sorted bookmarks back into the browser, that's fine, but there will no longer be real-time sorting of the active bookmark storage.
 
-* Store all information as JSON locally.  This data can be transferred to a cloud system, optionally.  It's important that the data remain user-owned/controlled.
+* Store all information as JSON locally.  This data can be transferred to a cloud system, optionally.  It's important that the data remain user-owned/controlled/managed.
 
 * Provide a JavaScript UI for managing the bookmarks (yes, this will be completely separate from the browser's bookmark manager).

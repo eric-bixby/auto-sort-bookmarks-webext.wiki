@@ -8,7 +8,7 @@ I'm considering a resign or an alternate approach to ASB to address current limi
 
 ## Solutions
 
-* Remove dependency on "Web Extensions".  Only use API to import/export of data.  Everything else should be independent of the WebExt-API and the browser.  If the user wishes to import the sorted bookmarks back into the browser, that's fine, but there will no longer be real-time sorting of the active bookmark storage.
+* Remove dependency on "Web Extensions".  Only use API to import/export of data.  Everything else should be independent of the WebExt-API and the browser.  If the user wishes to import the sorted bookmarks back into the browser, that's fine (it will be a single atom operation), but there will no longer be real-time sorting of the active bookmark storage (which are multiple uncontrolled operations).
 
 * Store all information as JSON locally.  This data can be transferred to a cloud system, optionally.  It's important that the data remain user-owned/controlled/managed (portable).
 

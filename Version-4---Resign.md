@@ -15,3 +15,5 @@ For the next version, I'm going to use an alternate approach in ASB to address c
 * Provide a JavaScript UI for managing the bookmarks (yes, this will be completely separate from the browser's bookmark manager).
 
 * Include "sort criteria" within folder name.  Have a "default/global" sorting criteria, but have a folder-level criteria option (just that folder or that folder and it's children).  Since the WebExt-API doesn't support tags for storing the meta-data (excluded folders and sort criteria) embed this data within the folder name.  This will make the folder name look funny, but now the data is retained when doing import/export back-and-forth.  Embed the default/global sort preferences into the root folder name.
+
+* I'm probably going to write this in C# and use the mono framework so that the app will run on multiple platforms.  Therefore, this will actually be in a new product rather than an upgrade to the existing add-on.  However, I will likely still need an add-on to help with the import/export functionality.

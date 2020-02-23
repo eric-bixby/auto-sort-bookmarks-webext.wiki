@@ -2,7 +2,7 @@ Locales/Translations (alphabetically by language code):
 
 | Code  | Language               | Author                                        |
 | ----- | ---------------------- | --------------------------------------------- |
-| de    | German                 | [Wawuschel](https://github.com/Wawuschel) - needs to be converted to new format |
+| de    | German                 | [Wawuschel](https://github.com/Wawuschel), [MeiGuddet](https://github.com/MeiGuddet) |
 | en    | English                | [antoyo](https://github.com/antoyo)           |
 | es    | Spanish                | (needed)                                      |
 | fr    | French                 | [antoyo](https://github.com/antoyo) - needs to be converted to new format |
@@ -11,4 +11,3 @@ Locales/Translations (alphabetically by language code):
 | pt-BR | Portuguese (Brazilian) | [Felipefpl](https://github.com/Felipefpl)     |
 | sv-SE | Swedish                | [Sopor](https://github.com/Sopor)             |
 | zh-CN | Chinese (Simplified)   | [Rictusempra](https://github.com/Rictusempra) - needs to be converted to new format |
-| zh-TW | Chinese (Taiwan)       | (needed)                                      |

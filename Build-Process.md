@@ -1,5 +1,5 @@
 ### Dependencies
-* [NodeJS](https://nodejs.org/)
+* [NodeJS](https://nodejs.org/) LTS
 * [weh](https://www.npmjs.com/package/weh)
 * [web-ext](https://www.npmjs.com/package/web-ext)
 

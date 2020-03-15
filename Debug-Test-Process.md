@@ -2,7 +2,7 @@ Normally, signed add-ons are installed into Firefox using the Mozilla website.  
 
 Here are the steps to install a non-signed add-on temporarily into Firefox:
 
-1. Download the .xpi from:
+1. Download the .xpi file from:
 https://github.com/eric-bixby/auto-sort-bookmarks-webext/releases
 1. Enter "about:debugging" into the address bar.
 1. Select "This Firefox" on the left side of the page.

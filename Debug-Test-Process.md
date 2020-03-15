@@ -4,7 +4,7 @@ Here are the steps to install a non-signed add-on temporarily into Firefox:
 
 1. Download the .xpi from:
 https://github.com/eric-bixby/auto-sort-bookmarks-webext/releases
-1. Enter "about:debugging" into the address-bar.
-1. Slect "This Firefox" on left-side of page.
-1. Select "Load Temporary Add-on" button (it will not be available when Firefox restarts).
+1. Enter "about:debugging" into the address bar.
+1. Select "This Firefox" on the left side of the page.
+1. Select the "Load Temporary Add-on" button (it will not be available when Firefox restarts).
 1. Select the downloaded .xpi file.

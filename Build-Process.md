@@ -7,4 +7,4 @@
 `weh --no-watch`
 
 ### Release
-`build_ff.sh`
+* Run [build_ff.sh](https://github.com/eric-bixby/auto-sort-bookmarks-webext/blob/master/build_ff.sh)

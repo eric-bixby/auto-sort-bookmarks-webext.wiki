@@ -8,10 +8,14 @@ For the next version, I'm going to use an alternate approach in ASB to address t
 
 ## Solutions
 
-* Remove dependency on "Web Extensions" API during sorting.  Only use API to import/export of data.  Everything else should be independent of the Web-Ext-API and the browser.  If the user wishes to import the sorted bookmarks back into the browser, that's fine (it will be a single atomic operation), but there will no longer be real-time sorting of the active bookmark storage (which are multiple uncontrolled/corruptable operations).
+* Remove dependency on "Web Extensions" API during sorting.  Only use API to import/export of data.  Everything else should be independent of the Web-Ext-API and the browser.  If the user wishes to import the sorted bookmarks back into the browser, that's fine (it will be a single atomic operation), but there will no longer be real-time sorting of the active bookmark storage based on API events (which may be one or more uncontrolled/corruptable operations).
 
-* Store all information as JSON locally (file/memory).  Export data as Netscape Bookmark format.  This data can then be transferred to a cloud system if the user wishes.  However, it's important that the data remain user-owned/controlled/managed (portable) and not limited to the add-on or the browser.
+* Store all information as JSON in local and/or cloud storage.
 
-* Provide a JavaScript UI for managing the bookmarks (yes, this will be completely separate from the browser's bookmark manager).  This bookmark manager should work on any browser and any platform.
+* Allow data to be exported as Netscape Bookmark format.  This data can then be transferred to a cloud system if the user wishes.  However, it's important that the data remain user-owned/controlled/managed (portable) and not limited to the add-on or the browser.
+
+* Provide a JavaScript UI as part of the add-on for managing the bookmarks (this will be completely separate from the browser's bookmark manager).  Sorting will be coordinated in real-time with UI events (UI may be locked during sorting, but sorting will be limited to only what was changed in the UI).
+
+* UI will support drag-and-drop.
 
 * Include "sort criteria" as tags (supported by Netscape Bookmark format).  Have a "default/global" sorting criteria, but also have a folder-level criteria option (just that folder or that folder and it's children).

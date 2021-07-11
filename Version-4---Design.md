@@ -26,12 +26,12 @@ I've thought about this for a while.  I did some prototyping but not much coding
 
 Mainly, I wanted to be able to manage bookmarks on multiple platforms from anywhere (work, home, mobile).
 
-One issue was creating an iOS app.  This means paying $100 a year for the privilege.  Not that there anything wrong with that if doing it to make money.  I'm working on this project purely for personal use (mine and others) and not to make money so it shouldn't cost me anything other than time.  Yes, I can do android for free, but I personally use an iPhone.  Yes, I could charge a small price to offset the expense, but I cannot justify doing that for an open-source project.
+One issue was creating an iOS app.  This means paying $100 a year for the privilege.  Not that there's anything wrong with that if doing it to make money.  I'm working on this project purely for personal use (mine and others) and not to make money so it shouldn't cost me anything other than time.  Yes, I can do android for free, but I personally use an iPhone.  Yes, I could charge a small price to offset the expense, but I cannot justify doing that for an open-source project.
 
-The second issue was having a web host or cloud service.  This costs money.  There are free sites but they tend to be blocked by work proxies.  Even a $5/month plan would be an added expense.
+The second issue was having a web host or cloud service.  This costs money also.  There are free sites but they tend to be blocked by my work proxy.  Even a $5/month plan would be an added expense and possibly blocked by my work proxy.
 
 The third issue is that using multiple bookmark sync services doesn't work.  There will eventually be data corruption (from the movie Highlander, "there can only be one").
 
-Here's what I decided to do instead.  Use only one sync service which means using only one web browser, so I'm using Firefox.  This works for my home and phone usage.  However, for work, only a locked-down version of Firefox ESR is available, which means I cannot install add-ons and Firefox Sync is disabled (it's lame).  This means I'll have to use a virtualized copy of Firefox at work or switch to everything to Chrome (which my work doesn't currently limit).
+Here's what I decided to do instead.  Use only one sync service which means using only one web browser, so I'm using Firefox.  This works for my home and phone usage.  However, for work, only a locked-down version of Firefox ESR is available, which means I cannot install add-ons and Firefox Sync is disabled (it's lame).  This means I'll have to use a virtualized copy of Firefox at work or switch everything to Chrome (which my work doesn't currently limit).
 
 By using Firefox on my iPhone, I'm able to keep my bookmarks in sync with my desktop/laptop devices and manage them using a mobile-friendly UI.  Using a website to manage bookmarks is not easy on a mobile device unless it has been designed to be.  I'd rather use the bookmark manager built into Firefox than a website like Everysync (it's fine on a desktop/laptop but not on a phone).

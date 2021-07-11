@@ -18,4 +18,12 @@ For the next version, I'm going to use an alternate approach in ASB to address t
 
 * UI will support drag-and-drop.
 
-* Include "sort criteria" as tags (supported by Netscape Bookmark format).  Have a "default/global" sorting criteria, but also have a folder-level criteria option (just that folder or that folder and it's children).
+* Include "sort criteria" as tags (supported by Netscape Bookmark format).  Have a "default/global" sorting criteria, but also have a folder-level criteria option (just that folder or that folder and its children).
+
+## Dropping This Idea
+
+I've thought about this for a while.  I did some prototyping but not much coding.  While I think it could be done, here's why I'm dropping it:
+
+* Requires writing an iOS app.  This means paying $100 a year for the privilege.  Not that there anything wrong with that if doing it to make money.  I'm working on this project purely for personal use (mine and others) and not to make money.  Yes, I can do android for free, but I personally use an iPhone.  Yes, I could charge a small price to offset the expense, but I cannot justify doing that for an open-source project.
+
+(to be continued).

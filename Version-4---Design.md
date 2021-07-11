@@ -12,7 +12,7 @@ For the next version, I'm going to use an alternate approach in ASB to address t
 
 * Store all information as JSON in local and/or cloud storage.
 
-* Allow data to be exported as Netscape Bookmark format.  This data can then be transferred to a cloud system if the user wishes.  However, it's important that the data remain user-owned/controlled/managed (portable) and not limited to the add-on or the browser.
+* Allow data to be exported in Netscape Bookmark format.  This data can then be transferred to a cloud system if the user wishes.  However, it's important that the data remain user-owned/controlled/managed (portable) and not limited to the add-on or the browser.
 
 * Provide a JavaScript UI as part of the add-on for managing the bookmarks (this will be completely separate from the browser's bookmark manager).  Sorting will be coordinated in real-time with UI events (UI may be locked during sorting, but sorting will be limited to only what was changed in the UI).
 
@@ -20,10 +20,16 @@ For the next version, I'm going to use an alternate approach in ASB to address t
 
 * Include "sort criteria" as tags (supported by Netscape Bookmark format).  Have a "default/global" sorting criteria, but also have a folder-level criteria option (just that folder or that folder and its children).
 
-## Dropping This Idea
+## Alternative
 
-I've thought about this for a while.  I did some prototyping but not much coding.  While I think it could be done, here's why I'm dropping it:
+I've thought about this for a while.  I did some prototyping but not much coding.  I'm going to explain what I wanted to accomplish, why I decided to drop it, and my alternative.
 
-* Requires writing an iOS app.  This means paying $100 a year for the privilege.  Not that there anything wrong with that if doing it to make money.  I'm working on this project purely for personal use (mine and others) and not to make money.  Yes, I can do android for free, but I personally use an iPhone.  Yes, I could charge a small price to offset the expense, but I cannot justify doing that for an open-source project.
+Mainly, I wanted to be able to manage bookmarks on multiple platforms from anywhere (work, home, mobile).
 
-(to be continued).
+One issue was creating an iOS app.  This means paying $100 a year for the privilege.  Not that there anything wrong with that if doing it to make money.  I'm working on this project purely for personal use (mine and others) and not to make money so it shouldn't cost me anything other than time.  Yes, I can do android for free, but I personally use an iPhone.  Yes, I could charge a small price to offset the expense, but I cannot justify doing that for an open-source project.
+
+The second issue was having a web host or cloud service.  This costs money.  There are free sites but they tend to be blocked by work proxies.  Even a $5/month plan would be an added expense.
+
+The third issue is that using multiple bookmark sync services doesn't work.  There will eventually be data corruption (from the movie Highlander, "there can only be one").
+
+Here's what I decided to do instead.  Use only one sync service which means using only one web browser, so I'm using Firefox.  This works for my home and phone usage.  However, for work, Firefox is available, but I cannot install add-ons and Firefox Sync is disabled (lame).

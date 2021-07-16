@@ -8,7 +8,7 @@ For the next version, I'm going to use an alternate approach in ASB to address t
 
 ## Solutions
 
-* Remove dependency on "Web Extensions" API during sorting.  Only use API to import/export of data.  Everything else should be independent of the Web-Ext-API and the browser.  If the user wishes to import the sorted bookmarks back into the browser, that's fine (it will be a single atomic operation), but there will no longer be real-time sorting of the active bookmark storage based on API events (which may be one or more uncontrolled/corruptable operations).
+* Remove dependency on "Web Extensions" API during sorting.  Only use API to import/export data.  Everything else should be independent of the Web-Ext-API and the browser.  If the user wishes to import the sorted bookmarks back into the browser, that's fine (it will be a single atomic operation), but there will no longer be real-time sorting of the active bookmark storage based on API events (which may be one or more uncontrolled/corruptable operations).
 
 * Store all information as JSON in local and/or cloud storage.
 
@@ -18,7 +18,7 @@ For the next version, I'm going to use an alternate approach in ASB to address t
 
 * UI will support drag-and-drop.
 
-* Include "sort criteria" as tags (supported by Netscape Bookmark format).  Have a "default/global" sorting criteria, but also have a folder-level criteria option (just that folder or that folder and its children).
+* Include "sort criteria" as tags (supported by Netscape Bookmark format).  Have a "default/global" sorting criteria and a folder-level criteria option (just that folder or that folder and its children).
 
 ## Alternative
 
@@ -32,6 +32,10 @@ The second issue was having a web host or cloud service.  This costs money also.
 
 The third issue is that using multiple bookmark sync services doesn't work.  There will eventually be data corruption (from the movie Highlander, "there can only be one").
 
-Here's what I decided to do instead.  Use only one sync service which means using only one web browser, so I'm using Firefox.  This works for my home and phone usage.  However, for work, only a locked-down version of Firefox ESR is available, which means I cannot install add-ons and Firefox Sync is disabled (it's lame).  This means I'll have to use a virtualized copy of Firefox at work or switch everything to Chrome (which my work doesn't currently limit).
+Here's what I decided to do instead.  Use only one sync service which means using only one web browser, so I'm using Firefox.  This works for my home and phone usage.  However, only a locked-down version of Firefox ESR is available for work, which means I cannot install add-ons and Firefox Sync is disabled (it's lame).  This means I'll have to use a virtualized copy of Firefox at work or switch everything to Chrome (which my work doesn't currently limit).
 
 By using Firefox on my iPhone, I'm able to keep my bookmarks in sync with my desktop/laptop devices and manage them using a mobile-friendly UI.  Using a website to manage bookmarks is not easy on a mobile device unless it has been designed to be.  I'd rather use the bookmark manager built into Firefox than a website like Everysync (it's fine on a desktop/laptop but not on a phone).
+
+## Update for Work
+
+My preference is to use Chrome at work.  While having two sync services is not ideal it might work if I only use one at a time.  On my home Firefox (Mac). I will temporarily disable Firefox Sync of bookmarks, then use EverSync manually.

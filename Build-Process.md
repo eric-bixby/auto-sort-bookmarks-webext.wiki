@@ -1,6 +1,6 @@
 ### Dependencies
-* [NodeJS](https://nodejs.org/) LTS
-* [weh](https://www.npmjs.com/package/weh)
+* [NodeJS](https://nodejs.org/) LTS/14
+* [weh](https://www.npmjs.com/package/weh) (depends on node@14, breaks on newer version)
 * [web-ext](https://www.npmjs.com/package/web-ext)
 
 ### Build

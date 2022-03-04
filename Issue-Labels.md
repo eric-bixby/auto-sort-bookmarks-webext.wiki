@@ -23,4 +23,4 @@ https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.m6w26eorv
   * Bug - The issue documents a broken, incorrect, or confusing feature behavior.
   * Enhancement - The issue is a request for new functionality including changes, enhancements, refactors, etc.
   * Maintenance - The issue is for code cleanup or typos, but does not change or improve feature behavior.
-  * Question - The issue is more of a question than a request for a new feature or to report a broken feature.
+  * Question/Comment - The issue is more of a question or comment than a request for a new feature or to report a broken feature.

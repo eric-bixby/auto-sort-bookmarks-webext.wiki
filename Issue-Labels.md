@@ -1,20 +1,14 @@
 Using GitHub issue labels based on the following blog post by Dave Lunny:<br>
 https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.m6w26eorv
 
-What are issue statuses, priorities, and resolutions?<be>
+What are issue statuses, priorities, and resolutions?<br>
 https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/
 
-* Type:
-  * Bug - The issue documents a broken, incorrect, or confusing feature behavior.
-  * Enhancement - The issue is a request for new functionality including changes, enhancements, refactors, etc.
-  * Maintenance - The issue is for code cleanup or typos, but does not change or improve feature behavior.
-  * Question/Comment - The issue is more of a question or comment than a request for a new feature or to report a broken feature.
-
 * Priority:
-  * Critical - P1
-  * High - P2
-  * Low - P4
-  * Medium - P3
+  * Critical - P1 - This problem will block progress.
+  * High - P2 - Serious problem that could block progress.
+  * Low - P4 - Minor problem or easily worked around.
+  * Medium - P3 - Has the potential to affect progress.
 
 * Status:
   * Abandoned
@@ -23,7 +17,13 @@ https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-stat
   * Blocked
   * Completed
   * In Progress
-  * On Hold
+  * On Hold - Waiting for information or action from someone other than the requester.
   * Pending
   * Review Needed
   * Revision Needed
+
+* Type:
+  * Bug - The issue documents a broken, incorrect, or confusing feature behavior.
+  * Enhancement - The issue is a request for new functionality.
+  * Maintenance - The issue is for code cleanup or typos, but does not change or improve feature behavior.
+  * Question/Comment - The issue is more of a question or comment than a request for a new feature or to report a broken feature.

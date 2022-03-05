@@ -1,9 +1,6 @@
 Using GitHub issue labels based on the following blog post by Dave Lunny:<br>
 https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.m6w26eorv
 
-What are issue statuses, priorities, and resolutions?<br>
-https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/
-
 * Priority:
   * Critical - P1 - This problem will block progress.
   * High - P2 - Serious problem that could block progress.

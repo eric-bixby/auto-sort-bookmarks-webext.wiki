@@ -12,16 +12,16 @@ https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-stat
   * Trivial - P5 - Trivial problem with little or no impact on progress.
 
 * Status:
-  * Abandoned
-  * Accepted
-  * Available
-  * Blocked
-  * Completed
-  * In Progress
+  * Abandoned - The issue is not being worked on.
+  * Accepted - The code has been reviewed and is ready for an upcoming release.
+  * Available - The issue is available or open for assignment.
+  * Blocked - The issue is blocked due to something that needs to be done first.
+  * Completed - The issue is closed.
+  * In Progress - The issue is currently being worked on.
   * On Hold - Waiting for information or action from someone other than the requester.
-  * Pending
-  * Review Needed
-  * Revision Needed
+  * Pending - The issue has been assigned but is not currently being worked on.
+  * Review Needed - The issue needs to be reviewed by someone (needs a code review).
+  * Revision Needed - The code has been reviewed but needs to be updated.
 
 * Type:
   * Bug - The issue documents a broken, incorrect, or confusing feature behavior.

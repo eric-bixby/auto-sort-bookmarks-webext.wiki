@@ -9,6 +9,7 @@ https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-stat
   * High - P2 - Serious problem that could block progress.
   * Low - P4 - Minor problem or easily worked around.
   * Medium - P3 - Has the potential to affect progress.
+  * Trivial - P5 - Trivial problem with little or no impact on progress.
 
 * Status:
   * Abandoned

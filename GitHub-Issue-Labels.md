@@ -2,11 +2,11 @@ Using GitHub issue labels based on the following blog post by Dave Lunny:<br>
 https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.m6w26eorv
 
 * Priority:
-  * Critical - P1 - This problem will block progress.
-  * High - P2 - Serious problem that could block progress.
-  * Low - P4 - Minor problem or easily worked around.
-  * Medium - P3 - Has the potential to affect progress.
-  * Trivial - P5 - Trivial problem with little or no impact on progress.
+  * P1 - Critical - This problem will block progress.
+  * P2 - High - Serious problem that could block progress.
+  * P3 - Medium - Has the potential to affect progress.
+  * P4 - Low - Minor problem or easily worked around.
+  * P5 - Trivial - Trivial problem with little or no impact on progress.
 
 * Status:
   * Abandoned - The issue is not being worked on.

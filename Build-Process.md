@@ -1,10 +1,8 @@
-### Dependencies
+### Dependencies (use links for install instructions)
 * [NodeJS](https://nodejs.org/) LTS/12
 * [weh](https://www.npmjs.com/package/weh) (currently depends on node@12)
 * [web-ext](https://www.npmjs.com/package/web-ext)
 
 ### Build
-`weh --no-watch`
-
-### Release
+The following script will build/generate the target Javascript code and bundle it into a .xpi file.
 * Run [build_ff.sh](https://github.com/eric-bixby/auto-sort-bookmarks-webext/blob/master/build_ff.sh)

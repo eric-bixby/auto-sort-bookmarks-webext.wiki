@@ -16,3 +16,7 @@ Install web-ext:
 ```bash
 npm install -g web-ext
 ```
+
+Newer dependency installed:
+old: React v16.12.0
+new: React v16.13.1

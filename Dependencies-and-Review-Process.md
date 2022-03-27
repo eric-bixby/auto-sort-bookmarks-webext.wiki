@@ -10,13 +10,9 @@ Therefore, the problem is, how do you bundle the add-on for submission so that i
 Install weh:
 ```bash
 npm install -g weh@2.4.0 gulp
-cd /usr/local/lib/node_modules/weh
-npm install --save webpack@^4.0.0 popper.js@^1.14.3
 ```
 
 Install web-ext:
 ```bash
 npm install -g web-ext
-cd /usr/local/lib/node_modules/web-ext
-npm i --save @types/download@8.0.1 body-parser@1.19.1 download@8.0.0 express@4.17.2 safe-compare@1.1.4
 ```

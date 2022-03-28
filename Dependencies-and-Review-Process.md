@@ -17,11 +17,12 @@ Install web-ext:
 npm install -g web-ext
 ```
 
-## Auto-Sort-Bookmarks 3.4.1 (built: Mon Feb 24 2020 22:01:46 GMT-0800 (Pacific Standard Time))
+## Version 3.4.1
+### built: Mon Feb 24 2020 22:01:46 GMT-0800 (Pacific Standard Time)
 
 Install weh:
 ```bash
-npm install -g weh@2.4.0 gulp
+npm install -g weh@2.4.0 gulp@4.0.2
 ```
 
 Override dependency with same version used for submitted source:
@@ -38,11 +39,12 @@ cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1
 ./build_ff.sh
 ```
 
-## Auto-Sort-Bookmarks 3.4 (built: Sat Apr 27 2019 11:37:48 GMT-0700 (PDT))
+## Version 3.4
+### built: Sat Apr 27 2019 11:37:48 GMT-0700 (PDT)
 
 Install weh:
 ```bash
-npm install -g weh@2.3.1 gulp
+npm install -g weh@2.3.1 gulp@4.0.1
 ```
 
 Override dependency with same version used for submitted source:

@@ -5,8 +5,6 @@ When previous versions were submitted, the dependencies were the latest so the r
 
 Two years after being approved, the add-on versions were re-reviewed, but the generated output is different due to dependency differences.
 
-Therefore, the problem is, how do you bundle the add-on for submission so that it can be produced at a later time?
-
 Install weh:
 ```bash
 npm install -g weh@2.4.0 gulp

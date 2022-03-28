@@ -28,4 +28,10 @@ For comparison, here's the path I extract the source code into:
 
 `/Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1`
 
+Now build the code:
+```bash
+cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1
+./build_ff.sh
+```
+
 The only difference should be the "build.date" file.

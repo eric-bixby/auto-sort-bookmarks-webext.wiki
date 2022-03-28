@@ -17,6 +17,9 @@ Install web-ext:
 npm install -g web-ext
 ```
 
-Newer dependency installed:
-old: React v16.12.0
-new: React v16.13.1
+Override dependency with version used for submitted source:
+```bash
+cd /usr/local/lib/node_modules/weh
+npm i prop-types@15.7.2
+npm i react-is@16.12.0
+```

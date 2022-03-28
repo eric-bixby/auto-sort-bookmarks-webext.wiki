@@ -17,7 +17,7 @@ Install web-ext:
 npm install -g web-ext
 ```
 
-## Auto-Sort-Bookmarks 3.4.1
+## Auto-Sort-Bookmarks 3.4.1 (built: Mon Feb 24 2020 22:01:46 GMT-0800 (Pacific Standard Time))
 
 Install weh:
 ```bash
@@ -38,7 +38,7 @@ cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1
 ./build_ff.sh
 ```
 
-## Auto-Sort-Bookmarks 3.4
+## Auto-Sort-Bookmarks 3.4 (built: Sat Apr 27 2019 11:37:48 GMT-0700 (PDT))
 
 Install weh:
 ```bash

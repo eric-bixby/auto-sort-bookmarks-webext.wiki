@@ -22,4 +22,5 @@ Override dependency with version used for submitted source:
 cd /usr/local/lib/node_modules/weh
 npm i prop-types@15.7.2
 npm i react-is@16.12.0
+npm i
 ```

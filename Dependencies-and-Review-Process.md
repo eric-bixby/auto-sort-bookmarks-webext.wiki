@@ -15,7 +15,7 @@ Install web-ext:
 npm install -g web-ext
 ```
 
-Override dependency with version used for submitted source:
+Override dependency with same version used for submitted source:
 ```bash
 cd /usr/local/lib/node_modules/weh
 npm i prop-types@15.7.2

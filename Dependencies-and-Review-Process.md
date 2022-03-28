@@ -24,7 +24,7 @@ npm i
 ```
 
 Because the output will contain relative paths, when building, the "build" folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels). 
-For comparison, here's the path I extract the source code into:
+For comparison, here's the path I extracted the source code into:
 
 `/Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1`
 

@@ -24,3 +24,8 @@ npm i prop-types@15.7.2
 npm i react-is@16.12.0
 npm i
 ```
+
+When building, the "build" folder needs to be at the same folder level as the original build (the names don't need to match, just the levels):
+/Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1/build
+
+The only difference should be the "build.date" file.

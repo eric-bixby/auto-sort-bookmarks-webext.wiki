@@ -5,6 +5,8 @@ When previous versions were submitted, the dependencies were the latest so the r
 
 Two or more years after being approved, the add-on versions were re-reviewed, but the generated output is different due to dependency differences.
 
+## Setup for All Versions
+
 Because the output will contain relative paths, when building, the "build" folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels). 
 For comparison, here's the path I extracted the source code into for version 3.4.1:
 
@@ -18,7 +20,8 @@ npm install -g web-ext
 ```
 
 ## Version 3.4.1
-### built: Mon Feb 24 2020 22:01:46 GMT-0800 (Pacific Standard Time)
+
+_built: Mon Feb 24 2020 22:01:46 GMT-0800 (Pacific Standard Time)_
 
 Install weh:
 ```bash
@@ -40,7 +43,8 @@ cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1
 ```
 
 ## Version 3.4
-### built: Sat Apr 27 2019 11:37:48 GMT-0700 (PDT)
+
+_built: Sat Apr 27 2019 11:37:48 GMT-0700 (PDT)_
 
 Install weh:
 ```bash

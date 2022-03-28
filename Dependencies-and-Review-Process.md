@@ -3,16 +3,25 @@ https://extensionworkshop.com/documentation/publish/add-on-policies/#submission-
 
 When previous versions were submitted, the dependencies were the latest so the reviewer used the same versions because they were the latest at the time of review.
 
-Two years after being approved, the add-on versions were re-reviewed, but the generated output is different due to dependency differences.
+Two or more years after being approved, the add-on versions were re-reviewed, but the generated output is different due to dependency differences.
 
-Install weh:
-```bash
-npm install -g weh@2.4.0 gulp
-```
+Because the output will contain relative paths, when building, the "build" folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels). 
+For comparison, here's the path I extracted the source code into for version 3.4.1:
+
+`/Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1`
+
+The only difference should be the "build.date" file.
 
 Install web-ext:
 ```bash
 npm install -g web-ext
+```
+
+## Auto-Sort-Bookmarks 3.4.1
+
+Install weh:
+```bash
+npm install -g weh@2.4.0 gulp
 ```
 
 Override dependency with same version used for submitted source:
@@ -23,15 +32,27 @@ npm i react-is@16.12.0
 npm i
 ```
 
-Because the output will contain relative paths, when building, the "build" folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels). 
-For comparison, here's the path I extracted the source code into:
-
-`/Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1`
-
 Now build the code:
 ```bash
 cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1
 ./build_ff.sh
 ```
 
-The only difference should be the "build.date" file.
+## Auto-Sort-Bookmarks 3.4
+
+Install weh:
+```bash
+npm install -g weh@2.3.1 gulp
+```
+
+Override dependency with same version used for submitted source:
+```bash
+cd /usr/local/lib/node_modules/weh
+(TBD)
+```
+
+Now build the code:
+```bash
+cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4
+./build_ff.sh
+```

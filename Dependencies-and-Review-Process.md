@@ -33,7 +33,6 @@ Override dependency with same version used for submitted source:
 cd /usr/local/lib/node_modules/weh
 npm i prop-types@15.7.2
 npm i react-is@16.12.0
-npm i
 ```
 
 Now build the code:
@@ -54,7 +53,9 @@ npm install -g weh@2.3.1 gulp@4.0.1
 Override dependency with same version used for submitted source:
 ```bash
 cd /usr/local/lib/node_modules/weh
-(TBD)
+npm I gulp@4.0.1
+npm I gulp4-run-sequence@0.3.2
+npm I jquery@3.4.0
 ```
 
 Now build the code:

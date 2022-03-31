@@ -16,7 +16,7 @@ The only difference should be the "build.date" file.
 
 Install web-ext:
 ```bash
-npm install -g web-ext
+npm i -g web-ext
 ```
 
 ## Version 3.4.1
@@ -25,7 +25,7 @@ _built: Mon Feb 24 2020 22:01:46 GMT-0800 (Pacific Standard Time)_
 
 Install weh:
 ```bash
-npm install -g weh@2.4.0 gulp@4.0.2
+npm i -g weh@2.4.0 gulp@4.0.2
 ```
 
 Override dependency with same version used for submitted source:
@@ -47,15 +47,14 @@ _built: Sat Apr 27 2019 11:37:48 GMT-0700 (PDT)_
 
 Install weh:
 ```bash
-npm install -g weh@2.3.1 gulp@4.0.1
+npm i -g weh@2.3.1 gulp@4.0.1
 ```
 
 Override dependency with same version used for submitted source:
 ```bash
 cd /usr/local/lib/node_modules/weh
-npm I gulp@4.0.1
-npm I gulp4-run-sequence@0.3.2
-npm I jquery@3.4.0
+npm i gulp@4.0.1
+npm i gulp4-run-sequence@0.3.2
 ```
 
 Now build the code:

@@ -1,13 +1,13 @@
 Locales/Translations (alphabetically by language code):
 
-| Code  | Language               | Author                                        |
-| ----- | ---------------------- | --------------------------------------------- |
-| de    | German                 | [Wawuschel](https://github.com/Wawuschel), [MeiGuddet](https://github.com/MeiGuddet) |
-| en    | English                | [antoyo](https://github.com/antoyo)           |
-| es    | Spanish                | (needed)                                      |
-| fr    | French                 | [antoyo](https://github.com/antoyo), [mi-g](https://github.com/mi-g) |
-| it    | Italian                | (needed)                                      |
-| ja    | Japanese               | [Shitennouji](https://github.com/Shitennouji) |
-| pt-BR | Portuguese (Brazilian) | [Felipefpl](https://github.com/Felipefpl)     |
-| sv-SE | Swedish                | [Sopor](https://github.com/Sopor)             |
-| zh-CN | Chinese (Simplified)   | [Rictusempra](https://github.com/Rictusempra) - needs to be converted to new format |
+| Code  | Language               | Author                                        | Comment |
+| ----- | ---------------------- | --------------------------------------------- | ------- |
+| de    | German                 | [MeiGuddet](https://github.com/MeiGuddet)     | |
+| en    | English                | [antoyo](https://github.com/antoyo)           | |
+| es    | Spanish                |                                               | Needed |
+| fr    | French                 | [mi-g](https://github.com/mi-g)               | |
+| it    | Italian                |                                               | Needed |
+| ja    | Japanese               | [Shitennouji](https://github.com/Shitennouji) | |
+| pt-BR | Portuguese (Brazilian) | [Felipefpl](https://github.com/Felipefpl)     | |
+| sv-SE | Swedish                | [Sopor](https://github.com/Sopor)             | |
+| zh-CN | Chinese (Simplified)   | [Rictusempra](https://github.com/Rictusempra) | Needs to be converted to new format |

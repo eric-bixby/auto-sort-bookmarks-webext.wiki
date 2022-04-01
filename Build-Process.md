@@ -11,5 +11,5 @@ Click on links for install instructions:
 The following script will build/generate the target Javascript code and bundle it into a .xpi file:
 
 ```bash
-[build_ff.sh](https://github.com/eric-bixby/auto-sort-bookmarks-webext/blob/master/build_ff.sh)
+build_ff.sh
 ```

@@ -5,7 +5,7 @@ Locales/Translations (alphabetically by language code):
 | de    | German                 | [Wawuschel](https://github.com/Wawuschel), [MeiGuddet](https://github.com/MeiGuddet) |
 | en    | English                | [antoyo](https://github.com/antoyo)           |
 | es    | Spanish                | (needed)                                      |
-| fr    | French                 | [antoyo](https://github.com/antoyo) - needs to be converted to new format |
+| fr    | French                 | [antoyo](https://github.com/antoyo), [mi-g](https://github.com/mi-g) |
 | it    | Italian                | (needed)                                      |
 | ja    | Japanese               | [Shitennouji](https://github.com/Shitennouji) |
 | pt-BR | Portuguese (Brazilian) | [Felipefpl](https://github.com/Felipefpl)     |

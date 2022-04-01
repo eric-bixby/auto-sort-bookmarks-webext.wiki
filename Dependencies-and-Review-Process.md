@@ -1,4 +1,4 @@
-Per the Mozilla/Firefox submission guidelines, add-ons that use transcompilers, like this one, need to be reproducible from source code:
+Per the Mozilla/Firefox submission guidelines, add-ons that use transcompilers, like this one, need to be reproducible from the source code:
 https://extensionworkshop.com/documentation/publish/add-on-policies/#submission-guidelines
 
 When previous versions were submitted, the dependencies were the latest so the reviewer used the same versions because they were the latest at the time of review.
@@ -25,10 +25,11 @@ _built: Mon Feb 24 2020 22:01:46 GMT-0800 (Pacific Standard Time)_
 
 Install weh:
 ```bash
-npm i -g weh@2.4.0 gulp@4.0.2
+npm i -g gulp@4.0.2
+npm i -g weh@2.4.0
 ```
 
-Override dependency with same version used for submitted source:
+Override dependency with the same version used for the submitted source:
 ```bash
 cd /usr/local/lib/node_modules/weh
 npm i prop-types@15.7.2
@@ -47,14 +48,14 @@ _built: Sat Apr 27 2019 11:37:48 GMT-0700 (PDT)_
 
 Install weh:
 ```bash
-npm i -g weh@2.3.1 gulp@4.0.1
+npm i -g gulp@3.9.1
+npm i -g weh@2.3.1
 ```
 
-Override dependency with same version used for submitted source:
+Override dependency with the same version used for the submitted source:
 ```bash
 cd /usr/local/lib/node_modules/weh
-npm i gulp@4.0.1
-npm i gulp4-run-sequence@0.3.2
+npm i gulp@3.9.1
 ```
 
 Now build the code:

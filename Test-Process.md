@@ -1,4 +1,4 @@
-Normally, signed add-ons are installed into Firefox using the Mozilla website.  However, when debugging or testing an add-on, the user needs to temporarily install a non-signed version into Firefox.
+Normally, signed add-ons are installed into Firefox using the (Mozilla add-on (AMO)[https://addons.mozilla.org/en-US/firefox/] website.  However, when debugging or testing an add-on, the user needs to temporarily install a non-signed version into Firefox.
 
 Here are the steps to install a non-signed add-on temporarily into Firefox:
 

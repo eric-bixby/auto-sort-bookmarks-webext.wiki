@@ -33,7 +33,7 @@ Override dependency with the same version used for the submitted source:
 ```bash
 cd /usr/local/lib/node_modules/weh
 npm i prop-types@15.7.2
-npm i react-is@16.12.0
+npm i react@16.8.4
 ```
 
 Now build the code:
@@ -46,7 +46,7 @@ cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1
 
 _built: Sat Apr 27 2019 11:37:48 GMT-0700 (PDT)_
 
-Workarounds:
+Reference for workarounds used:
 1) [gulp-hastask-is-not-a-function](https://stackoverflow.com/questions/48513573/gulp-error-gulp-hastask-is-not-a-function) => install gulp@3.9.1
 2) [referenceerror-primordials-is-not-defined-in-node-js](https://stackoverflow.com/questions/55921442/how-to-fix-referenceerror-primordials-is-not-defined-in-node-js) => install graceful-fs@4.2.2
 

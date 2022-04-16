@@ -5,7 +5,9 @@ When previous versions were submitted, the dependencies were the latest so the r
 
 Two or more years after being approved, the add-on versions were re-reviewed, but the generated output is different due to dependency differences.
 
-## Setup for All Versions
+Therefore, this documents the steps needed to re-create a particular version for the review process at a later date.
+
+## All Versions Setup
 
 Because the output will contain relative paths, when building, the "build" folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels). 
 For comparison, here's the path I extracted the source code into for version 3.4.1:

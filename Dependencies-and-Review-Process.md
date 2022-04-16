@@ -63,6 +63,8 @@ npm i gulp@3.9.1
 npm I graceful-fs@4.2.2
 ```
 
+**TBD: This needs more work; there are additional version changes.**
+
 Now build the code:
 ```bash
 cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4

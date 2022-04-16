@@ -21,6 +21,31 @@ Install web-ext:
 npm i -g web-ext
 ```
 
+## Version 3.4.2
+
+_built: ?_
+Install weh:
+```bash
+npm i -g gulp@4.0.2
+npm i -g weh@2.10.0
+```
+
+Override dependency with the same version used for the submitted source:
+```bash
+cd /usr/local/lib/node_modules/gulp
+cp <download_folder>/npm-shrinkwrap.json ./npm-shrinkwrap.json
+npm i
+cd /usr/local/lib/node_modules/weh
+cp <download_folder>/npm-shrinkwrap.json ./npm-shrinkwrap.json
+npm i
+```
+
+Now build the code:
+```bash
+cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.2
+./build_ff.sh
+```
+
 ## Version 3.4.1
 
 _built: Mon Feb 24 2020 22:01:46 GMT-0800 (Pacific Standard Time)_

@@ -23,7 +23,7 @@ npm i -g web-ext
 
 ## Version 3.4.2
 
-_built: ?Thu Apr 21 2022 19:37:20 GMT-0700 (Pacific Daylight Time)_
+_built: Thu Apr 21 2022 19:37:20 GMT-0700 (Pacific Daylight Time)_
 
 First, follow the instructions under the section "All Versions Setup".
 

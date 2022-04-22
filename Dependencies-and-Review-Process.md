@@ -23,7 +23,10 @@ npm i -g web-ext
 
 ## Version 3.4.2
 
-_built: ?_
+_built: ?Thu Apr 21 2022 19:37:20 GMT-0700 (Pacific Daylight Time)_
+
+First, follow the instructions under the section "All Versions Setup".
+
 Install weh:
 ```bash
 npm i -g gulp@4.0.2
@@ -47,6 +50,8 @@ cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.2
 
 _built: Mon Feb 24 2020 22:01:46 GMT-0800 (Pacific Standard Time)_
 
+First, follow the instructions under the section "All Versions Setup".
+
 Install weh:
 ```bash
 npm i -g gulp@4.0.2
@@ -63,34 +68,5 @@ npm i react@16.8.4
 Now build the code:
 ```bash
 cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1
-./build_ff.sh
-```
-
-## Version 3.4
-
-_built: Sat Apr 27 2019 11:37:48 GMT-0700 (PDT)_
-
-Reference for workarounds used:
-1) [gulp-hastask-is-not-a-function](https://stackoverflow.com/questions/48513573/gulp-error-gulp-hastask-is-not-a-function) => install gulp@3.9.1
-2) [referenceerror-primordials-is-not-defined-in-node-js](https://stackoverflow.com/questions/55921442/how-to-fix-referenceerror-primordials-is-not-defined-in-node-js) => install graceful-fs@4.2.2
-
-Install weh:
-```bash
-npm i -g gulp@3.9.1
-npm i -g weh@2.3.1
-```
-
-Override dependency with the same version used for the submitted source:
-```bash
-cd /usr/local/lib/node_modules/weh
-npm i gulp@3.9.1
-npm I graceful-fs@4.2.2
-```
-
-**TBD: This needs more work; there are additional version changes.**
-
-Now build the code:
-```bash
-cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4
 ./build_ff.sh
 ```

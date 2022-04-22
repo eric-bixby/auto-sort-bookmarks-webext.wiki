@@ -35,9 +35,6 @@ Override dependency with the same version used for the submitted source:
 cd /usr/local/lib/node_modules/gulp
 cp <download_folder>/npm-shrinkwrap.json ./npm-shrinkwrap.json
 npm i
-cd /usr/local/lib/node_modules/weh
-cp <download_folder>/npm-shrinkwrap.json ./npm-shrinkwrap.json
-npm i
 ```
 
 Now build the code:

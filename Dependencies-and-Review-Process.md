@@ -33,7 +33,7 @@ npm i -g weh@2.10.0
 Override dependency with the same version used for the submitted source:
 ```bash
 cd /usr/local/lib/node_modules/gulp
-cp <download_folder>/npm-shrinkwrap.json ./npm-shrinkwrap.json
+cp <download_folder>/weh-npm-shrinkwrap.json ./npm-shrinkwrap.json
 npm i
 ```
 

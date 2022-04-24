@@ -10,9 +10,9 @@ Therefore, this documents the steps needed to re-create a particular version for
 ## All Versions Setup
 
 Because the output will contain relative paths, when building, the source code folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels). 
-For comparison, here's the path I extracted the source code into for version 3.4.1:
+For comparison, here's the path I extracted the source code into for version 3.4.2:
 
-`/Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1`
+`/Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.2`
 
 The only difference should be the "build.date" file.
 
@@ -35,8 +35,8 @@ npm i -g weh@2.10.0
 
 Override dependency with the same version used for the submitted source:
 ```bash
-cd /usr/local/lib/node_modules/gulp
-cp <download_folder>/weh-npm-shrinkwrap.json ./npm-shrinkwrap.json
+cd /usr/local/lib/node_modules/weh
+cp <source_folder>/weh-npm-shrinkwrap.json ./npm-shrinkwrap.json
 npm i
 ```
 

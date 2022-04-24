@@ -36,7 +36,7 @@ npm i -g weh@2.10.0
 Override dependency with the same version used for the submitted source:
 ```bash
 cd /usr/local/lib/node_modules/weh
-cp <source_folder>/weh-npm-shrinkwrap.json ./npm-shrinkwrap.json
+cp /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.2/weh-npm-shrinkwrap.json ./npm-shrinkwrap.json
 npm i
 ```
 

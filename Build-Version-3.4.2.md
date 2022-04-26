@@ -13,14 +13,14 @@ For comparison, here's the path I extracted the source code into for version 3.4
 
 `/Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.2`
 
-## Install web-exit
+## Install web-ext
 
 Install web-ext:
 ```bash
 npm i -g web-ext
 ```
 
-## Install gulo and weh
+## Install gulp and weh
 
 First, follow the instructions under the section "All Versions Setup".
 

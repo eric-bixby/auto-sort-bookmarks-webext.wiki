@@ -22,15 +22,13 @@ npm i -g web-ext
 
 ## Install gulp and weh
 
-First, follow the instructions under the section "All Versions Setup".
-
 Install weh:
 ```bash
 npm i -g gulp@4.0.2
 npm i -g weh@2.10.0
 ```
 
-Override dependency with the same version used for the submitted source:
+Override dependencies with the same version used for the submitted source rather than the latest:
 ```bash
 cd /usr/local/lib/node_modules/weh
 cp /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.2/weh-npm-shrinkwrap.json ./npm-shrinkwrap.json

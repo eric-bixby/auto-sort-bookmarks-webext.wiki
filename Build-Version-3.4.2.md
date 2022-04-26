@@ -1,10 +1,7 @@
-## Dependencies
+## Install NodeJS
 
 Click on links for install instructions:
-
-* [NodeJS](https://nodejs.org/) LTS/12
-* [weh](https://www.npmjs.com/package/weh) (currently depends on node LTS/12)
-* [web-ext](https://www.npmjs.com/package/web-ext)
+[NodeJS](https://nodejs.org/) LTS/12 (required by weh)
 
 ## Source Folder
 
@@ -20,6 +17,8 @@ Install web-ext:
 npm i -g web-ext
 ```
 
+More information: [web-ext](https://www.npmjs.com/package/web-ext)
+
 ## Install gulp and weh
 
 Install weh:
@@ -34,6 +33,8 @@ cd /usr/local/lib/node_modules/weh
 cp /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.2/weh-npm-shrinkwrap.json ./npm-shrinkwrap.json
 npm i
 ```
+
+More details: [weh](https://www.npmjs.com/package/weh) (currently depends on node LTS/12)
 
 ## Build
 

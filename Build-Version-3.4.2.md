@@ -19,7 +19,7 @@ npm i -g web-ext
 
 More information: [web-ext](https://www.npmjs.com/package/web-ext)
 
-## Install gulp and weh
+## Install weh
 
 Install weh:
 ```bash
@@ -47,4 +47,4 @@ cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.2
 
 The only difference between the submitted source and the generated source should be the "build.date" file.
 
-_Version 3.4.2 built: Thu Apr 21 2022 19:37:20 GMT-0700 (Pacific Daylight Time)_
+_build.date: Thu Apr 21 2022 19:37:20 GMT-0700 (Pacific Daylight Time)_

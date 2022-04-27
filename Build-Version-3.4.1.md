@@ -34,12 +34,17 @@ npm i prop-types@15.7.2
 npm i react@16.8.4
 ```
 
+More details: [weh](https://www.npmjs.com/package/weh) (currently depends on node LTS/12)
+
 ## Build
 
-Now build the code:
+The following script will build/generate the target Javascript code and bundle it into a .xpi file:
+
 ```bash
 cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1
 ./build_ff.sh
 ```
+
+The only difference between the submitted source and the generated source should be the "build.date" file.
 
 _build date: Mon Feb 24 2020 22:01:46 GMT-0800 (Pacific Standard Time)_

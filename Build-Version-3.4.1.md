@@ -1,6 +1,4 @@
-_built: Mon Feb 24 2020 22:01:46 GMT-0800 (Pacific Standard Time)_
-
-First, follow the instructions under the section "All Versions Setup".
+## Install weh
 
 Install weh:
 ```bash
@@ -15,8 +13,12 @@ npm i prop-types@15.7.2
 npm i react@16.8.4
 ```
 
+## Build
+
 Now build the code:
 ```bash
 cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1
 ./build_ff.sh
 ```
+
+_build date: Mon Feb 24 2020 22:01:46 GMT-0800 (Pacific Standard Time)_

@@ -1,3 +1,24 @@
+## Install NodeJS
+
+Click on links for install instructions:
+[NodeJS](https://nodejs.org/) LTS/12 (required by weh)
+
+## Source Folder
+
+Because the output will contain relative paths, when building, the source code folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels). 
+For comparison, here's the path I extracted the source code into for version 3.4.1:
+
+`/Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.1`
+
+## Install web-ext
+
+Install web-ext:
+```bash
+npm i -g web-ext
+```
+
+More information: [web-ext](https://www.npmjs.com/package/web-ext)
+
 ## Install weh
 
 Install weh:

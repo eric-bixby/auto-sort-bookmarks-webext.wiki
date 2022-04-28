@@ -1,7 +1,7 @@
 ## Install NodeJS
 
 Click on links for install instructions:
-[NodeJS](https://nodejs.org/) LTS/12 (required by weh)
+[NodeJS](https://nodejs.org/en/about/releases/) LTS/12.X (required by weh)
 
 ## Source Folder
 

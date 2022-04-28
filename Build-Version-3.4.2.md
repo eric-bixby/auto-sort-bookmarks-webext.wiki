@@ -1,6 +1,6 @@
 ## Install NodeJS
 
-Install [NodeJS LTS 12.X](https://nodejs.org/en/about/releases/) (required by weh)
+Install [NodeJS version 12.22.12](https://nodejs.org/en/about/releases/) (npm version 6.14.16)
 
 ## Source Folder
 
@@ -33,7 +33,7 @@ cp /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.2/weh-npm-shrinkwrap.jso
 npm i
 ```
 
-More information: [weh](https://www.npmjs.com/package/weh) (currently depends on NodeJS LTS/12.X)
+More information: [weh](https://www.npmjs.com/package/weh) (weh depends on NodeJS 12.X; newer versions not supported)
 
 ## Build
 

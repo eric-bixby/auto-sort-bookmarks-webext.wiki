@@ -11,7 +11,7 @@ Install [NodeJS version 12.22.12](https://nodejs.org/en/about/releases/) (npm ve
 Because the output will contain relative paths, when building, the source code folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels). 
 For comparison, here's the path I extracted the source code into for version 3.4.2:
 
-`/Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.2`
+`~/temp/auto-sort-bookmarks-webext-3.4.2`
 
 ## Install web-ext
 
@@ -32,8 +32,8 @@ npm i -g weh@2.10.0
 
 Override dependencies with the same version used for the submitted source rather than the latest:
 ```bash
-cd /usr/local/lib/node_modules/weh
-cp /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.2/weh-npm-shrinkwrap.json ./npm-shrinkwrap.json
+cd `npm root -g`/weh
+cp ~/temp/auto-sort-bookmarks-webext-3.4.2/weh-npm-shrinkwrap.json ./npm-shrinkwrap.json
 npm i
 ```
 

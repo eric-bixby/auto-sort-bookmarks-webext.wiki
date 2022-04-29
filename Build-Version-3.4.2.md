@@ -44,7 +44,7 @@ More information: [weh](https://www.npmjs.com/package/weh) (weh depends on NodeJ
 The following script will build/generate the target Javascript code and bundle it into a .xpi file:
 
 ```bash
-cd /Users/ericbixby/temp/auto-sort-bookmarks-webext-3.4.2
+cd ~/temp/auto-sort-bookmarks-webext-3.4.2
 ./build_ff.sh
 ```
 

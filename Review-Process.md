@@ -3,6 +3,6 @@ https://extensionworkshop.com/documentation/publish/add-on-policies/#submission-
 
 If the source is built by the reviewer close to the date of the original build, the dependencies will likely be the same versions, so the review should pass.
 
-However, two or more years after being approved, if the add-on is re-reviewed, then the generated build output will likely be different due to dependency differences.
+However, two or more years after being approved, if the add-on is re-reviewed, then the generated build output will likely be different due to dependency version differences.
 
-Therefore, use "nom shrinkwrap" on 'weh' to re-create the same dependency versions used.
+Therefore, use "npm shrinkwrap" on 'weh' to re-create the same dependency versions used.

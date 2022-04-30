@@ -1,6 +1,6 @@
 ## Operating System
 
-Built on Ubuntu.
+Built on Ubuntu 20.04.4 LTS.
 
 ## Install NodeJS
 
@@ -50,4 +50,4 @@ cd ~/temp/auto-sort-bookmarks-webext-3.4.3
 
 The only difference between the submitted source and the generated source should be the "build.date" file.
 
-_build.date: Thu Apr 21 2022 19:37:20 GMT-0700 (Pacific Daylight Time)_
+_build.date: Fri Apr 29 2022 18:13:44 GMT-0700 (Pacific Daylight Time)_

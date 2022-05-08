@@ -1,9 +1,4 @@
-## remove existing image
-
-- docker images
-- docker rmi id
-
-## build new image
+## build image
 
 - docker build -t asb .
 

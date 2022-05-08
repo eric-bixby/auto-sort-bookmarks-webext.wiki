@@ -1,7 +1,7 @@
 ## remove existing image
 
 - docker images
-- docker rmi <id>
+- docker rmi id
 
 ## build new image
 

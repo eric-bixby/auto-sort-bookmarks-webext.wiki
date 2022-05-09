@@ -3,7 +3,6 @@
 ```bash
 ./docker-build.sh
 ```
-- 
 
 ## 2) Copy .xpi to host
 

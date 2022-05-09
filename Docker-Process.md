@@ -1,7 +1,12 @@
-## Build
+## 1) Build
 
-- ./docker-build.sh
+```bash
+./docker-build.sh
+```
+- 
 
-## Copy .xpi to host
+## 2) Copy .xpi to host
 
-- ./docker-copy.sh
+```bash
+./docker-copy.sh
+```

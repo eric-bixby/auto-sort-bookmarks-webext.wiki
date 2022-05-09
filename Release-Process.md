@@ -11,11 +11,11 @@ Here is the current process to release a new version of Auto-Sort Bookmarks:
  * Create new release on the [release page][3] and upload XPI file.
 
 ### AMO
- * Update the description page on [AMO][4].
  * Upload the new version on [AMO][4].
- * Create new release notes on [AMO][4].
+ * Update the description page on [AMO][5].
 
 [1]: https://github.com/eric-bixby/auto-sort-bookmarks-webext/blob/master/src/manifest.json
 [2]: https://github.com/eric-bixby/auto-sort-bookmarks-webext/blob/master/README.md
 [3]: https://github.com/eric-bixby/auto-sort-bookmarks-webext/releases
-[4]: https://addons.mozilla.org/en-us/firefox/addon/auto-sort-bookmarks/
+[4]: https://addons.mozilla.org/en-US/developers/addon/auto-sort-bookmarks/versions
+[5]: https://addons.mozilla.org/en-US/developers/addon/auto-sort-bookmarks/edit

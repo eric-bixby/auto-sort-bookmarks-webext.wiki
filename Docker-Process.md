@@ -6,7 +6,7 @@
 ./docker-build.sh
 ```
 
-## 2) Copy .xpi to host
+## 2) Copy .xpi from container to host
 
 ```bash
 ./docker-copy.sh

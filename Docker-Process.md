@@ -1,7 +1,7 @@
-## build image
+## Build
 
-- docker build -t asb .
+- ./docker-build.sh
 
-## execute and connect
+## Copy .xpi to host
 
-- docker run -it asb bash
+- ./docker-copy.sh

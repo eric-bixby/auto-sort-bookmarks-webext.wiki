@@ -14,4 +14,4 @@
 ./docker-copy.sh
 ```
 
-The .xpi file will be copied to the current directory.
+If the build was successful, the .xpi file will be copied to the current directory.

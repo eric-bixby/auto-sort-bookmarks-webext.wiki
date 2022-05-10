@@ -13,3 +13,5 @@
 ```bash
 ./docker-copy.sh
 ```
+
+The .xpi file will be copied to the current directory.

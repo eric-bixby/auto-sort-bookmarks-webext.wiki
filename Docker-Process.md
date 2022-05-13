@@ -8,4 +8,4 @@
 ./docker-build.sh
 ```
 
-If the build was successful, the build folder and .xpi file will be copied to the current directory.
+If the build was successful, the build folder and .xpi file will be copied from the container to the current directory.

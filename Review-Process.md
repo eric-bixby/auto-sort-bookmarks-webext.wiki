@@ -9,4 +9,4 @@ Therefore, Use "npm shrinkwrap" on 'weh' to re-create the same dependency versio
 
 Normally, the reviewer should be able to follow the [Build Process](https://github.com/eric-bixby/auto-sort-bookmarks-webext/wiki/Build-Process) instructions.  However, due to issues with WebPack, the build results differ based on the platform and/or environment.
 
-Therefore, use the [Docker Process](https://github.com/eric-bixby/auto-sort-bookmarks-webext/wiki/Docker-Process) instead.
+Therefore, use the [Docker Process](https://github.com/eric-bixby/auto-sort-bookmarks-webext/wiki/Docker-Process) instead for consistent build results.

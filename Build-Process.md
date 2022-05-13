@@ -11,7 +11,7 @@ Install NodeJS version 12.22.12 (npm version 6.14.16)
 
 Because the output will contain relative paths, when building, the source code folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels).
 
-`~/temp/auto-sort-bookmarks-webext-X.Y.Z`
+`~/Downloads/auto-sort-bookmarks-webext-X.Y.Z`
 
 ## Install web-ext
 
@@ -33,7 +33,7 @@ npm i -g weh@2.10.0
 Override dependencies with the same version used for the submitted source rather than the latest:
 ```bash
 cd `npm root -g`/weh
-cp ~/temp/auto-sort-bookmarks-webext-X.Y.Z/weh-npm-shrinkwrap.json ./npm-shrinkwrap.json
+cp ~/Downloads/auto-sort-bookmarks-webext-X.Y.Z/weh-npm-shrinkwrap.json ./npm-shrinkwrap.json
 npm i
 ```
 
@@ -44,7 +44,7 @@ More information: [weh](https://www.npmjs.com/package/weh) (weh depends on NodeJ
 The following script will build/generate the target Javascript code and bundle it into a .xpi file:
 
 ```bash
-cd ~/temp/auto-sort-bookmarks-webext-X.Y.Z
+cd ~/Downloads/auto-sort-bookmarks-webext-X.Y.Z
 ./build_ff.sh
 ```
 

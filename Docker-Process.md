@@ -8,10 +8,4 @@
 ./docker-build.sh
 ```
 
-## 3) Copy .xpi from container to host
-
-```bash
-./docker-copy.sh
-```
-
-If the build was successful, the .xpi file will be copied to the current directory.
+If the build was successful, the build folder and .xpi file will be copied to the current directory.

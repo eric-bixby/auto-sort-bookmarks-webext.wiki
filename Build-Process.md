@@ -17,7 +17,7 @@ Because the output will contain relative paths, when building, the source code f
 
 Install web-ext:
 ```bash
-npm i -g web-ext
+npm i -g web-ext@6.8.0
 ```
 
 More information: [web-ext](https://www.npmjs.com/package/web-ext)

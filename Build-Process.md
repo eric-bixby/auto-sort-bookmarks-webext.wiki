@@ -9,7 +9,7 @@ Install NodeJS version 12.22.12 (npm version 6.14.16).
 
 ## Source Folder Location
 
-Because the build output will contain relative paths in some files, when building for verification/reproducibility purposes, the source code folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels).
+Because the build output will contain relative paths in some files, when building for AMO verification/reproducibility purposes, the source code folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels).
 
 If using the downloaded source code:
 `~/Downloads/auto-sort-bookmarks-webext-X.Y.Z/` (where X.Y.Z is the version number)
@@ -52,4 +52,4 @@ cd ~/Downloads/auto-sort-bookmarks-webext-X.Y.Z
 ./build_ff.sh
 ```
 
-The only difference between the submitted and generated sources should be the "build.date" file.
+The only difference between the AMO submitted and generated sources should be the "build.date" file.

@@ -1,17 +1,21 @@
 ## Operating System
 
-Built on Ubuntu.
+It is primarily built on Ubuntu. Also built on macOS and Windows.
 
 ## Install NodeJS
 
-Install NodeJS version 12.22.12 (npm version 6.14.16)
-[Use nvm to install a particular version of node](https://phoenixnap.com/kb/install-latest-node-js-and-nmp-on-ubuntu).
+Install NodeJS version 12.22.12 (npm version 6.14.16).
+[Use nvm to install a particular node version](https://phoenixnap.com/kb/install-latest-node-js-and-nmp-on-ubuntu).
 
-## Source Folder
+## Source Folder Location
 
 Because the build output will contain relative paths in some files, when building for verification/reproducibility purposes, the source code folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels).
 
-`~/Downloads/auto-sort-bookmarks-webext-X.Y.Z`
+If using the downloaded source code:
+`~/Downloads/auto-sort-bookmarks-webext-X.Y.Z/` (where X.Y.Z is the version number)
+
+If using the cloned repo:
+`~/git/auto-sort-bookmarks-webext/`
 
 ## Install web-ext
 
@@ -48,4 +52,4 @@ cd ~/Downloads/auto-sort-bookmarks-webext-X.Y.Z
 ./build_ff.sh
 ```
 
-The only difference between the submitted source and the generated source should be the "build.date" file.
+The only difference between the submitted and generated sources should be the "build.date" file.

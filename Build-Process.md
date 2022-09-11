@@ -53,3 +53,4 @@ cd ~/Downloads/auto-sort-bookmarks-webext-X.Y.Z
 ```
 
 The only difference between the AMO submitted and generated sources should be the "build.date" file.
+However, if you use a different OS/Platform, the bundle order might be different.

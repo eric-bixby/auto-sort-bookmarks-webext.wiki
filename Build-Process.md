@@ -9,7 +9,7 @@ Install NodeJS version 12.22.12 (npm version 6.14.16)
 
 ## Source Folder
 
-Because the output will contain relative paths, when building, the source code folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels).
+Because the build output will contain relative paths in some files, when building for verification/reproducibility purposes, the source code folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels).
 
 `~/Downloads/auto-sort-bookmarks-webext-X.Y.Z`
 

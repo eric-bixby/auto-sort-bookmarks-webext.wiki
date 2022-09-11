@@ -1,6 +1,6 @@
 ## Operating System
 
-It is primarily built on Ubuntu. Also built on macOS and Windows.
+It is primarily built on Ubuntu. It also builds on macOS and Windows.
 
 ## Install NodeJS
 

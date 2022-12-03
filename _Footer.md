@@ -1,0 +1,1 @@
+Copyright 2022 [Eric Bixby](https://eric-bixby.github.io/)

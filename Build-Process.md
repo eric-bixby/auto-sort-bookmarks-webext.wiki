@@ -1,6 +1,6 @@
 ## Operating System
 
-It is primarily built on Ubuntu. It also builds on macOS and Windows.
+The add-on is primarily built on Ubuntu (using Docker). It also builds on macOS and Windows.
 
 ## Install NodeJS
 

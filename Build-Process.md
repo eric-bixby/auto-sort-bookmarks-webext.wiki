@@ -11,11 +11,8 @@ Install NodeJS version 12.22.12 (npm version 6.14.16).
 
 Because the build output will contain relative paths in some files, when building for AMO verification/reproducibility purposes, the source code folder needs to be at the same folder level as the original build (the names don't need to match, just the folder levels).
 
-If using the downloaded source code:
-`~/Downloads/auto-sort-bookmarks-webext-X.Y.Z/` (where X.Y.Z is the version number)
-
-If using the cloned repo:
-`~/git/auto-sort-bookmarks-webext/`
+The docker container uses this location:
+`/root/auto-sort-bookmarks-webext/`
 
 ## Install web-ext
 

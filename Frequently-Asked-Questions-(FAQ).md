@@ -1,4 +1,4 @@
-## Why does options/preferences page keep showing or startup?
+## Why does options/preferences page keep showing on startup?
 
 In versions prior to 3.3, your preferences are stored as a cookie in Firefox and cookies are being cleared on startup.  Either disable clearing cookies or exclude the clearing of the auto-sort-bookmarks cookie.  Starting in version 3.3, preferences are no longer stored as a cookie.
 

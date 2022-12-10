@@ -1,6 +1,6 @@
 ## Operating System
 
-The add-on is primarily built on Ubuntu (using Docker). It also builds on macOS and Windows.
+The add-on is primarily built on Ubuntu ([using Docker](https://github.com/eric-bixby/auto-sort-bookmarks-webext/wiki/Docker-Process)). It also builds on macOS and Windows.  The following steps are for those that do not wish to use the Docker build process.
 
 ## Install NodeJS
 

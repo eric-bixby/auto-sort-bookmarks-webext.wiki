@@ -14,6 +14,9 @@ Because the build output will contain relative paths in some files, when buildin
 The docker container uses this location:
 `/root/auto-sort-bookmarks-webext/`
 
+Your location will probably be something like:
+`~/Downloads/auto-sort-bookmarks-webext-X.Y.Z`
+
 ## Install web-ext
 
 Install web-ext:

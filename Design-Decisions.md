@@ -19,7 +19,7 @@ Like the following:
 * Be careful what you remove -- there was code added for better performance on Windows.  It got deleted because it made no difference on MacOS.  Need to add comments for this type of code.  While JavaScript runs on different platforms,
 keep in mind that the behavior may not be consistent on all platforms.
 
-Older Design Decisions
+Older Design Decisions (by https://github.com/antoyo)
 ----------------------
 
  * First, I do not use the [places/bookmarks][13] module from the Add-on SDK because it is too slow. I wrote my own [bookmarks][14] module instead.

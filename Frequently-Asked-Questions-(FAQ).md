@@ -1,11 +1,10 @@
-## Why does options/preferences page keep showing on startup?
+## Why does the options/preferences page keep showing on startup?
 
-In versions prior to 3.3, your preferences are stored as a cookie in Firefox and cookies are being cleared on startup.  Either disable clearing cookies or exclude the clearing of the auto-sort-bookmarks cookie.  Starting in version 3.3, preferences are no longer stored as a cookie.
+In versions prior to 3.3, your preferences are stored as a cookie in Firefox, and the cookie is cleared on startup.  Either disable cookie clearing or exclude the auto-sort-bookmarks cookie from clearing.  Starting in version 3.3, preferences are no longer stored as a cookie.
 
-On Wed, Mar 14, 2018 at 1:28 AM, Connect wrote:
-`Today I did some testing and found that I’m sure that Ccleaner is the source of the problem – but I also found a cookie`
-`54cd1d42-a605-426f-b906-a5e1b6f07d8c which when I added it to the list of Ccleaner’s ‘Cookies to keep’ stopped the`
-`problem.`
+On Wed, Mar 14, 2018, at 1:28 AM, Connect wrote:
+`Today I did some testing and found that I’m sure that CCleaner is the source of the problem – but I also found a cookie.`
+`54cd1d42-a605-426f-b906-a5e1b6f07d8c, which, when I added it to the list of CCleaner’s ‘Cookies to keep’, stopped the problem.`
 
 ## How do I change the language used by the add-on?
 
